@@ -302,7 +302,7 @@ const awards = getPersonalAwards();
       <div class="home-projects">
         {projects.map(p => (
           <a
-            href={p.url}
+            href={p.internal ? localeHref(p.url, Astro.currentLocale) : p.url}
             class="home-project"
             {...(p.internal ? {} : { target: '_blank', rel: 'noopener noreferrer' })}
           >
