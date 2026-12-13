@@ -1,0 +1,116 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import T from '../../../components/T.astro';
+import { localeHref } from '../../../lib/i18n';
+
+export function getStaticPaths() {
+  return [{ params: { lang: undefined } }, { params: { lang: 'en' } }];
+}
+
+const isEn = Astro.currentLocale === 'en';
+const workshop = 'Make an NFC-Activated Christmas Gift with Codex';
+const experience = 'https://matt-nfc-ink.pages.dev/';
+---
+<BaseLayout
+  title={isEn ? 'A Winter Visit · NFC Christmas Workshop' : '冬夜來信｜用 Codex 做一份 NFC 聖誕禮物'}
+  description={isEn
+    ? 'I reused my dreamcatcher postcard for a Codex Christmas workshop and turned the warm-up exercise into a 3D invitation. Here’s what changed along the way.'
+    : '一場用 Codex 做 NFC 聖誕禮物的工作坊，讓我繼續打磨一張名片。從捕夢網明信片、平面插畫到 3D 雪地拜訪，記下我對工具選擇的體會。'}
+  lang={isEn ? 'en' : 'zh-TW'}
+>
+  <article class="visit">
+    <a class="back" href={localeHref('/projects/', Astro.currentLocale)}>
+      <T zh="回到個人專案" en="Back to Side Projects" />
+    </a>
+    <h1><T zh="冬夜來信" en="A Winter Visit" /></h1>
+    <p class="event"><T zh="用 Codex 做一份 NFC 聖誕禮物" en={workshop} /></p>
+
+    <figure>
+      <img src="/images/winter-visit.webp" width="1254" height="1254"
+        alt={isEn ? 'A fox in a red scarf holds a fountain pen outside a snowy cabin.' : '圍著紅圍巾的狐狸抱著鋼筆，身後是雪地裡亮著燈的小屋。'} />
+      <figcaption>
+        <T zh="來我家的路上，選幾個問題問我吧！" en="Pick a few questions on the way to my cabin." />
+      </figcaption>
+    </figure>
+
+    <section>
+      <h2><T zh="禮物早就做好了" en="I already had a gift" /></h2>
+      <p><T zh="這場工作坊要我們用 Codex 和 NFC 做一份聖誕禮物。手機碰一下標籤，收禮的人會看到什麼？我想直接用已經做好的" en="At the Codex workshop, we had a Christmas gift to make. What would someone see when they tapped an NFC tag with their phone? I had something in mind already. I could use my " /><a href="https://telaaurealab.com/festive/xmas" target="_blank" rel="noopener noreferrer"><T zh="聖誕捕夢網明信片" en="Christmas Dreamcatcher Postcard" /></a><T zh="，所以這次沒有為明信片另外開發功能。" en=" just as it was, without building anything new for it." /></p>
+      <p><T zh="反而是工作坊前段做的數位名片，讓我一路改了下去。交換名片，對方知道可以去哪裡找到我。可是兩個人就站在彼此面前，接下來聊什麼？" en="It was the digital calling card from the warm-up that I kept working on. A card tells you how to find me later. But if we’re standing right there together, what do we talk about now?" /></p>
+      <blockquote><T zh="「把捕夢網寫成程式，哪一步最難？」" en="“What was hardest about turning a dreamcatcher into code?”" /></blockquote>
+      <p><T zh="這是名片上的一道題目。我把問題列出來，答案留到見面時再說。" en="That’s one of the questions on my card. I left the answers for when we meet." /></p>
+      <a class="source" href="https://luma.com/8lm21esz" target="_blank" rel="noopener noreferrer"><T zh="在 Luma 看工作坊介紹" en="Read the workshop brief on Luma" /></a>
+    </section>
+
+    <section>
+      <h2><T zh="一張名片，從鋼筆到雪地" en="From pen and paper to a snowy forest" /></h2>
+      <p><T zh="最早的名片像一張方格紙。我保留了紅筆圈題的動作，換上冬夜插畫，再讓訪客切換語言。如果三題都選不出來，就擲個骰子。" en="My first card looked like graph paper. I kept the red ink for circling questions, added the winter illustration and made the card bilingual. Can’t pick a question? Roll the die." /></p>
+      <div class="stages">
+        {[
+          ['ink', '方格紙、鋼筆和三道問題', 'A pen, graph paper and three questions', 844],
+          ['winter', '狐狸、小屋和冬夜信紙', 'A fox, a cabin and winter stationery', 844],
+          ['questions', '換成英文，紅圈還在', 'The same question, still circled in English', 966],
+        ].map(([key, zh, en, height]) => (
+          <figure>
+            <a href={`/images/winter-visit/${key}.png`}>
+              <img src={`/images/winter-visit/${key}.png`} width="390" height={Number(height)} loading="lazy" alt={String(isEn ? en : zh)} />
+            </a>
+            <figcaption><T zh={String(zh)} en={String(en)} /></figcaption>
+          </figure>
+        ))}
+      </div>
+      <p class="note"><T zh="點圖片可放大。後兩張是同一版名片切換語言與選題後的畫面。" en="Open any image for a closer look. The last two show the same card before and after picking a question and switching languages." /></p>
+    </section>
+
+    <section>
+      <h2><T zh="下次，我會先把工具接好" en="Next time, I’ll connect the tools first" /></h2>
+      <p><T zh="這次讓我最有感的，是 ChatGPT 接了哪些工具，做出來的東西差很多。一開始，我做出的是 2D 卡片、超連結和 AI 生成的圖片。接上 Creative Production、Build Web Apps 和 Game Studio 之後，我就能把畫面裡那間小屋，變成真的可以走進去的地方。" en="What stood out to me was how much the tools I connected to ChatGPT changed what I could make. I started with a 2D card, links and AI-generated images. After connecting Creative Production, Build Web Apps and Game Studio, I could turn the cabin in that picture into a place you could actually walk into." /></p>
+      <p><T zh="下次開工，我會先想清楚作品需要哪些畫面和互動，盤點合適的 connector 和 plugin，接好再開始做。" en="Next time, I’ll start by listing what I want people to see and do. Then I’ll check which connectors and plugins fit and set them up before I start building." /></p>
+    </section>
+
+    <section class="ending">
+      <img src="/images/winter-visit/cabin.png" width="390" height="844" loading="lazy"
+        alt={isEn ? 'A fox on the sofa between a lit Christmas tree and the fireplace.' : '狐狸坐在聖誕樹與壁爐中間的沙發上。'} />
+      <div>
+        <h2><T zh="來我家坐坐" en="Come in from the snow" /></h2>
+        <p><T zh="現在，拆開信，每選一題就沿著雪徑走一段。第三段路的盡頭是小屋。敲門進來，點一下沙發上的狐狸，牠會把你選的問題還給你。" en="Open the letter and take a walk. Each question brings you a little closer to the cabin. After the third stretch, knock on the door. The fox on the sofa has been keeping your questions for you." /></p>
+        <a class="visit-link" href={experience + (isEn ? '?lang=en' : '?lang=zh')} target="_blank" rel="noopener noreferrer">
+        <T zh="拆開《冬夜來信》" en="Open A Winter Visit" />
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 4h6v6m0-6L10 14M9 5H4v15h15v-5"/></svg>
+      </a>
+        <p class="note"><T zh="用手機直式體驗，沒有 NFC 標籤也能開啟。" en="Try it in portrait mode on your phone. No NFC tag needed." /></p>
+      </div>
+    </section>
+  </article>
+</BaseLayout>
+
+<style>
+  .visit { max-width: var(--max-width); margin: 0 auto; line-height: 1.85; }
+  .back, .note { font-size: .92rem; }
+  h1 { font-size: clamp(2.35rem, 7vw, 3.25rem); letter-spacing: -.04em; line-height: 1.16; margin: 1rem 0 .4rem; }
+  .event, .note { color: var(--color-text-muted); line-height: 1.55; }
+  .visit > figure { position: relative; margin: 1.5rem 0 0; overflow: hidden; border-radius: var(--radius-md); aspect-ratio: 1.29; }
+  .visit > figure img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center top; }
+  .visit > figure figcaption { position: absolute; bottom: 5%; left: 6%; width: 78%; color: #183e36; font: 600 clamp(1.06rem, 3.3vw, 1.55rem)/1.4 Georgia, "Songti TC", serif; text-wrap: balance; }
+  section { margin-top: 2rem; }
+  h2 { font-size: 1.5rem; line-height: 1.4; margin-bottom: .7rem; }
+  p { margin: 0 0 .9rem; }
+  blockquote { margin: 1.4rem 0; border-left: 3px solid var(--color-accent); padding-left: 1rem; color: var(--color-accent); font-size: 1.22rem; font-weight: 600; }
+  .visit-link { display: inline-flex; align-items: center; gap: .65rem; padding: .6rem 1.2rem; margin-top: .5rem; background: var(--color-accent); color: var(--color-accent-fg); border-radius: var(--radius-sm); font-weight: 650; text-decoration: none; }
+  .visit-link:hover { background: var(--color-accent-hover); }
+  .note { margin-top: .6rem; }
+  .stages { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1.4rem; }
+  .stages figure { margin: 0; }
+  .stages a { display: block; }
+  .stages img, .ending img { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); border: 1px solid var(--color-border); }
+  .stages figcaption { margin-top: .6rem; line-height: 1.5; font-size: .94rem; }
+  .ending { border-top: 1px solid var(--color-border); padding-top: 2rem; display: grid; grid-template-columns: 25% 1fr; gap: 2rem; align-items: center; }
+  @media (max-width: 520px) {
+    .stages { gap: .5rem; }
+    .ending { display: block; }
+    .ending img { float: right; width: 30%; margin: 0 0 .5rem 1rem; }
+    .visit-link { clear: both; }
+    .visit > figure { aspect-ratio: 1.1; }
+    .visit > figure figcaption { width: 82%; bottom: 9%; }
+  }
+</style>

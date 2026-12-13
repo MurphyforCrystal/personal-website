@@ -267,6 +267,24 @@ footer .container {
 
 .footer-links { display: flex; gap: var(--spacing-md); }
 .footer-links a { color: var(--color-text-muted); font-size: 0.85rem; }
+@media (max-width: 640px) {
+  footer .footer-links { flex-wrap: wrap; align-items: center; gap: .75rem 1rem; }
+}
+@media (max-width: 445px) {
+  html[lang="en"] body > header .container {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    gap: 10px;
+  }
+  html[lang="en"] body > header .nav-right { display: contents; }
+  html[lang="en"] body > header nav {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    row-gap: 22px;
+  }
+}
 
 /* ===== Home Page ===== */
 .home-intro { margin-bottom: var(--spacing-xl); }
