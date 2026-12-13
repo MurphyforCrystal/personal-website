@@ -116,7 +116,7 @@ a.lang-pill:hover {
   .nav-series { display: none; }
 }
 
-.hero { padding: 3rem 0 1.75rem; }
+.hero { padding: 2.1rem 0 1.25rem; }
 .hero-badge {
   display: inline-block;
   background: rgba(91, 79, 255, 0.08);
@@ -128,59 +128,92 @@ a.lang-pill:hover {
   text-transform: uppercase;
   padding: 0.28rem 0.8rem;
   border-radius: 99px;
-  margin-bottom: 1.1rem;
+  margin-bottom: 0.9rem;
 }
 .hero h1 {
   font-size: clamp(1.55rem, 4.5vw, 2.2rem);
   font-weight: 800;
   letter-spacing: -0.02em;
   line-height: 1.32;
-  margin-bottom: 0.85rem;
+  margin-bottom: 0.75rem;
 }
 .hero .subtitle {
-  font-size: 1.04rem;
+  font-size: 1.02rem;
   color: var(--color-text-muted);
-  line-height: 1.75;
-  margin-bottom: 1.3rem;
+  line-height: 1.72;
+  margin-bottom: 1rem;
 }
 .hero-meta-grid {
   background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
-  padding: 0.9rem 1.15rem;
-  margin-bottom: 1.15rem;
+  padding: 0.85rem 1.1rem;
+  margin-bottom: 0.75rem;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-  gap: 0.55rem 1.2rem;
-  font-size: 0.84rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 0.48rem 1.15rem;
+  font-size: 0.83rem;
   color: var(--color-text-muted);
 }
 .hero-meta-grid strong { color: var(--color-text); }
-.hero-tags { display: flex; gap: 0.45rem; flex-wrap: wrap; }
+.hero-tags {
+  display: flex;
+  gap: 0.35rem 0.75rem;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 1.05rem;
+}
 .hero-tag {
-  background: var(--color-tag-bg);
-  border: 1px solid var(--color-border);
   color: var(--color-text-muted);
-  font-size: 0.75rem;
+  font-size: 0.76rem;
   font-weight: 600;
-  padding: 0.22rem 0.7rem;
-  border-radius: 99px;
+}
+.hero-tag::before {
+  content: '#';
+  color: var(--color-accent);
+  opacity: 0.75;
+  margin-right: 0.1rem;
 }
 
+.toc-details {
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  padding: 0.55rem 0;
+  margin-bottom: 0.25rem;
+}
+.toc-summary {
+  cursor: pointer;
+  list-style: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.83rem;
+  font-weight: 700;
+  color: var(--color-text-muted);
+  padding: 0.2rem 0;
+  user-select: none;
+}
+.toc-summary::-webkit-details-marker { display: none; }
+.toc-summary::after {
+  content: '▾';
+  font-size: 0.8rem;
+  transition: transform 0.15s ease;
+}
+.toc-details[open] .toc-summary::after { transform: rotate(180deg); }
+.toc-summary:hover { color: var(--color-accent); }
 .toc-bar {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.45rem;
-  padding: 0.9rem 0 1.4rem;
-  border-bottom: 1px solid var(--color-border);
+  gap: 0.42rem;
+  padding: 0.65rem 0 0.3rem;
 }
 .toc-chip {
-  font-size: 0.78rem;
+  font-size: 0.77rem;
   font-weight: 600;
   color: var(--color-text-muted);
   background: var(--color-surface);
   border: 1px solid var(--color-border);
-  padding: 0.28rem 0.72rem;
+  padding: 0.24rem 0.68rem;
   border-radius: 99px;
   transition: border-color 0.15s, color 0.15s;
 }
@@ -188,6 +221,117 @@ a.lang-pill:hover {
   border-color: var(--color-accent);
   color: var(--color-accent);
   text-decoration: none;
+}
+
+/* Workshop Photo Figures & Prototype Split */
+.photo-figure {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  margin: 1.25rem 0;
+  box-shadow: var(--card-shadow);
+}
+.photo-figure.hero-figure { margin: 0.9rem 0 0.25rem; }
+.photo-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.photo-caption {
+  padding: 0.72rem 1rem;
+  font-size: 0.81rem;
+  color: var(--color-text-muted);
+  line-height: 1.55;
+  border-top: 1px solid var(--color-border);
+  background: #ffffff;
+}
+.photo-credit {
+  display: block;
+  margin-top: 0.22rem;
+  font-size: 0.74rem;
+  color: #64748b;
+}
+
+.prototype-split {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.15rem;
+  align-items: start;
+  margin-top: 1.25rem;
+}
+@media (min-width: 700px) {
+  .prototype-split {
+    grid-template-columns: 1.08fr 0.92fr;
+  }
+}
+.prototype-split .photo-figure { margin: 0; }
+.prototype-text {
+  background: #ffffff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.05rem 1.2rem;
+  box-shadow: var(--card-shadow);
+}
+.prototype-text h3 {
+  margin-top: 0;
+  margin-bottom: 0.55rem;
+  font-size: 0.98rem;
+}
+.prototype-list {
+  margin: 0.75rem 0 0 1.2rem;
+  font-size: 0.89rem;
+  color: var(--color-text-muted);
+}
+.prototype-list li { margin-bottom: 0.35rem; }
+
+.bonus-card {
+  margin-top: 1.5rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.05rem 1.2rem;
+}
+.bonus-card > h3 {
+  margin: 0 0 0.75rem;
+  font-size: 0.98rem;
+}
+.bonus-split {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  align-items: start;
+}
+@media (min-width: 680px) {
+  .bonus-split { grid-template-columns: 0.92fr 1.08fr; }
+}
+.bonus-split .photo-figure { margin: 0; }
+.bonus-info p {
+  font-size: 0.88rem;
+  color: var(--color-text-muted);
+  margin-bottom: 0.75rem;
+  line-height: 1.65;
+}
+.community-links {
+  list-style: none;
+  margin: 0 !important;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+  font-size: 0.83rem !important;
+}
+.community-links li {
+  margin: 0;
+  padding: 0.55rem 0.75rem;
+  background: #ffffff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  line-height: 1.5;
+}
+.community-links strong {
+  display: block;
+  color: var(--color-text);
+  margin-bottom: 0.12rem;
 }
 
 .page-body section { padding: 2.15rem 0; }
@@ -763,38 +907,49 @@ table.compare-table th {
     <h1>AI 時代的前瞻設計思考：從未來錐、未來輪到 YC 創業選題</h1>
     <p class="subtitle">當 UI 與軟體開發的門檻快速歸零，真正難的是想清楚「未來缺什麼、今天該做什麼」。整理我在推測設計工作坊學到的整套結構化工具，做成可套用的通用模板，並接回 Y Combinator 的選題思考。</p>
 
-    <div class="hero-meta-grid">
-      <div><strong>工作坊名稱</strong>：#2026 週末未來 Future Weekend — AI &amp; 工作未來參與式工作坊</div>
-      <div><strong>主辦單位</strong>：Speculative Futures Taipei × IxDF Taipei（Phil Balagtas、Ricky Yu、Lydia Lu）</div>
-      <div><strong>日期與地點</strong>：2026 年 12 月 6 日（週日）14:00–18:00｜臺北 Day 1 CoWorking（國父紀念館站）</div>
-    </div>
-
     <div class="hero-tags">
       <span class="hero-tag">前瞻設計</span>
       <span class="hero-tag">設計思考</span>
       <span class="hero-tag">YC 創業選題</span>
       <span class="hero-tag">Speculative Futures</span>
-      <span class="hero-tag">工作坊實作筆記</span>
     </div>
+
+    <div class="hero-meta-grid">
+      <div><strong>工作坊名稱：</strong>#2026 週末未來 Future Weekend — AI &amp; 工作未來參與式工作坊</div>
+      <div><strong>主辦單位：</strong><a href="https://www.speculativefutures.design/taipei" target="_blank" rel="noopener">Speculative Futures Taipei</a> × <a href="https://ixdf.org/local-group/asia/taiwan/taipei" target="_blank" rel="noopener">IxDF Taipei</a></div>
+      <div><strong>講者與引導：</strong><a href="https://www.linkedin.com/in/neshacom/" target="_blank" rel="noopener">Phil Balagtas</a> · <a href="https://www.linkedin.com/in/liweiyu" target="_blank" rel="noopener">Ricky Yu</a> · <a href="https://www.linkedin.com/in/lee-lu-b3123382" target="_blank" rel="noopener">Lydia Lu</a></div>
+      <div><strong>日期與地點：</strong>2026 年 12 月 6 日（週日）14:00–18:00｜臺北 <a href="https://day1taipei.com/" target="_blank" rel="noopener">Day 1 CoWorking</a>（國父紀念館站）</div>
+    </div>
+
+    <figure class="photo-figure hero-figure">
+      <img src="/projects/one-more-step/futures-thinking-yc/01-workshop-group.webp" width="1440" height="842" loading="eager" fetchpriority="high" decoding="async" alt="2026 年 12 月 6 日 Speculative Futures Taipei × IxDF Taipei「AI &amp; 工作未來」參與式工作坊全體合照">
+      <figcaption class="photo-caption">
+        工作坊全體參與者與講師大合照：前排舉著 Speculative Futures Taipei 與 IxDF 標誌（Day 1 CoWorking，2026-12-06）。
+        <span class="photo-credit">Photo credit：主辦單位 IxDF Taipei × Speculative Futures Taipei</span>
+      </figcaption>
+    </figure>
   </header>
 
-  <nav class="toc-bar" aria-label="文章目錄">
-    <a class="toc-chip" href="#sec-intro">起點：UI 容易、UX 缺席</a>
-    <a class="toc-chip" href="#sec-ft-dt">未來思考 vs. 設計思考</a>
-    <a class="toc-chip" href="#sec-cone">未來錐 PPPP</a>
-    <a class="toc-chip" href="#sec-matrix">三維度情境矩陣（互動）</a>
-    <a class="toc-chip" href="#sec-wheel">未來輪：快思轉慢想</a>
-    <a class="toc-chip" href="#sec-assembly">未來頭條 × 公民議會</a>
-    <a class="toc-chip" href="#sec-ltc">現場實作：長照資源重分配</a>
-    <a class="toc-chip" href="#sec-yc">What if 黃金圈 × YC 選題</a>
-    <a class="toc-chip" href="#sec-refs">參考文獻</a>
-  </nav>
+  <details class="toc-details">
+    <summary class="toc-summary">展開章節目錄（8 節）</summary>
+    <nav class="toc-bar" aria-label="文章目錄">
+      <a class="toc-chip" href="#sec-intro">起點：UI 容易、UX 缺席</a>
+      <a class="toc-chip" href="#sec-ft-dt">未來思考 vs. 設計思考</a>
+      <a class="toc-chip" href="#sec-cone">未來錐 PPPP</a>
+      <a class="toc-chip" href="#sec-matrix">三維度情境矩陣（互動）</a>
+      <a class="toc-chip" href="#sec-wheel">未來輪：快思轉慢想</a>
+      <a class="toc-chip" href="#sec-assembly">未來頭條 × 公民議會</a>
+      <a class="toc-chip" href="#sec-ltc">現場實作：長照資源重分配</a>
+      <a class="toc-chip" href="#sec-yc">What if 黃金圈 × YC 選題</a>
+      <a class="toc-chip" href="#sec-refs">參考文獻</a>
+    </nav>
+  </details>
 
   <div class="page-body">
     <section id="sec-intro">
       <h2>當做出網頁與 App 變得極度容易，我為什麼跑去上這場課？</h2>
       <p>參加這場工作坊之前，我一直從設計的角度在思考一個問題：在 AI 開發能力爆發性成長的時代，做出一個網頁、一支 App 或完整的使用者介面（UI）已經變得非常容易；但真正牽動人與服務如何互動的<strong>使用者體驗（UX）</strong>，以及「到底做什麼才真正有價值、值得投入時間」，卻還沒有被大家好好想過。</p>
-      <p>那段時間我剛好也在思考創業選題與接下來該往哪裡投入。走進由 <strong>Speculative Futures Taipei</strong> 與 <strong>IxDF Taipei</strong> 主辦的工作坊，跟著 Phil Balagtas、Ricky Yu 和 Lydia Lu 走完四個小時的參與式演練後，我有個很深的體會：這套前瞻設計（Futures / Speculative Design）的方法並不是什麼我完全沒想過的新道理，而是它用文獻和清楚的步驟，把我原本零散放在腦袋裡的思考習慣<strong>結構化</strong>下來——讓我自己看懂原來我平常就是這樣想事情的，也終於有一套共通語言，能清楚地把這些思考過程跟別人溝通。</p>
+      <p>那段時間我剛好也在思考創業選題與接下來該往哪裡投入。走進由 <a href="https://www.speculativefutures.design/taipei" target="_blank" rel="noopener"><strong>Speculative Futures Taipei</strong></a> 與 <a href="https://ixdf.org/local-group/asia/taiwan/taipei" target="_blank" rel="noopener"><strong>IxDF Taipei</strong></a> 主辦的工作坊，跟著創辦倡議者 <a href="https://www.linkedin.com/in/neshacom/" target="_blank" rel="noopener">Phil Balagtas</a> 與分會主理人 <a href="https://www.linkedin.com/in/liweiyu" target="_blank" rel="noopener">Ricky Yu</a> 及 <a href="https://www.linkedin.com/in/lee-lu-b3123382" target="_blank" rel="noopener">Lydia Lu</a> 走完四個小時的參與式演練後，我有個很深的體會：這套前瞻設計（Futures / Speculative Design）的方法並不是什麼我完全沒想過的新道理，而是它用文獻和清楚的步驟，把我原本零散放在腦袋裡的思考習慣<strong>結構化</strong>下來——讓我自己看懂原來我平常就是這樣想事情的，也終於有一套共通語言，能清楚地把這些思考過程跟別人溝通。</p>
     </section>
 
     <section id="sec-ft-dt">
@@ -1218,6 +1373,14 @@ table.compare-table th {
         </svg>
         <div class="diagram-caption">改繪自 Jerome C. Glenn (1972 / 2009) 未來輪空白模板，刻意把第三圈保留成外圍追問空間，避免只停在第一圈直覺反應。</div>
       </div>
+
+      <figure class="photo-figure">
+        <img src="/projects/one-more-step/futures-thinking-yc/02-futures-wheel-discussion.webp" width="1400" height="945" loading="lazy" decoding="async" alt="分組圍桌進行「進展停滯時代」未來輪（Futures Wheel）便利貼推演現場">
+        <figcaption class="photo-caption">
+          小組現場實作：針對我們抽到的「進展停滯時代」，把一到三階連鎖效應寫進桌面未來輪大海報。
+          <span class="photo-credit">Photo credit：主辦單位 IxDF Taipei × Speculative Futures Taipei</span>
+        </figcaption>
+      </figure>
     </section>
 
     <section id="sec-assembly">
@@ -1271,11 +1434,43 @@ table.compare-table th {
         </div>
       </div>
 
-      <p>最後在製作「敘事原型」時，我們直接用手邊的小廢物拼出一個實體<strong>小金庫</strong>，用好幾條<strong>布條</strong>貼上金額標籤來代表稅收與資金怎麼流進基金，再做出不同顏色的手作角色代表長輩與年輕人，用細線與小物件串出「誰提供照護服務、誰繳稅換保障、資金怎麼透過基金回流給第一線照護者與創業者」。當整個多方循環被擺在桌面上看得到、摸得到時，現場其他組很快就能針對稅率公平性或道德風險直接貼便利貼辯論——這比只寫十頁文字提案有力得多。</p>
+      <figure class="photo-figure">
+        <img src="/projects/one-more-step/futures-thinking-yc/03-ltc-prototype-overview.webp" width="1440" height="753" loading="lazy" decoding="async" alt="工作坊桌上實作總覽：左側 AI 財富輪迴計畫筆記、中央長照基金金庫、右上每日新聞頭條與右下 What if 四格畫布">
+        <figcaption class="photo-caption">
+          桌面上串起完整推演：從左方的「AI 財富輪迴計畫」與三色便利貼共識、右上方的《DAILY NEWS》未來頭條，到右下方的 What if「財富分配器」畫布。
+          <span class="photo-credit">Photo credit：主辦單位 IxDF Taipei × Speculative Futures Taipei</span>
+        </figcaption>
+      </figure>
+
+      <div class="prototype-split">
+        <div class="prototype-text">
+          <h3>把多方資金循環做成桌面上摸得到的實體原型</h3>
+          <p>最後在製作「敘事原型」時，我們直接用手邊的小廢物拼出一個實體<strong>小金庫</strong>，用好幾條<strong>布條</strong>貼上金額標籤來代表稅收與資金怎麼流進基金，再做出不同顏色的手作角色代表長輩與年輕人，用細線與小物件串出「誰提供照護服務、誰繳稅換保障、資金怎麼透過基金回流給第一線照護者與創業者」。當整個多方循環被擺在桌面上看得到、摸得到時，現場其他組很快就能針對稅率公平性或道德風險直接貼便利貼辯論——這比只寫十頁文字提案有力得多。</p>
+          <ul class="prototype-list">
+            <li><strong>金庫與流向布條</strong>：標記富人與企業如何注資基金、換取減稅與照護保障。</li>
+            <li><strong>出資者與長照稅物件</strong>：拆解不同產業依獲利動態調整的長照貢獻稅率。</li>
+            <li><strong>服務預約與照護角色</strong>：現場做出 QR 服務預約湯匙與受照護者角色，串聯第一線服務與補助回饋。</li>
+          </ul>
+        </div>
+        <figure class="photo-figure">
+          <img src="/projects/one-more-step/futures-thinking-yc/04-ltc-vault-prototype.webp" width="1080" height="1325" loading="lazy" decoding="async" alt="長照基金金庫實體敘事原型特寫：金庫紙盒、資金流布條、出資者盒、長照稅包裝與服務預約 QR 湯匙">
+          <figcaption class="photo-caption">
+            現場拼出的「長照基金金庫」敘事原型特寫：資金布條、出資者盒與服務預約節稅機制一覽。
+            <span class="photo-credit">Photo credit：主辦單位 IxDF Taipei × Speculative Futures Taipei</span>
+          </figcaption>
+        </figure>
+      </div>
     </section>
 
     <section id="sec-yc">
       <h2>七、What if 敘事原型（黃金圈）× 接軌 YC 創業選題原則</h2>
+      <figure class="photo-figure">
+        <img src="/projects/one-more-step/futures-thinking-yc/05-whatif-2035-slide.webp" width="1400" height="1028" loading="lazy" decoding="async" alt="現場投影畫面「What if ? 建造 2035 未來的產品和服務」與 Speculative Futures Taipei、IxDF 桌牌">
+        <figcaption class="photo-caption">
+          工作坊壓軸主題「What if ? 建造 2035 未來的產品和服務」，邀請每一組把抽象趨勢收斂成一個具體物件。
+          <span class="photo-credit">Photo credit：主辦單位 IxDF Taipei × Speculative Futures Taipei</span>
+        </figcaption>
+      </figure>
       <p>工作坊最後一個畫布工具是 <strong>What if 敘事原型（Diegetic Prototype，Kirby 2010；Bleecker 2009）</strong>。它要求我們假想一個彷彿已經存在於未來世界中的具體產品或制度，依序回答四個格子，並在角落補上「對自己的影響」：</p>
 
       <div class="whatif-canvas">
@@ -1429,6 +1624,36 @@ table.compare-table th {
         <li>World Economic Forum (2026-01). <em>Four Futures for Jobs in the New Economy: AI and Talent in 2030</em>. <a href="https://www.weforum.org/publications/four-futures-for-jobs-in-the-new-economy-ai-and-talent-in-2030/" target="_blank" rel="noopener">weforum.org/publications/four-futures-for-jobs…</a></li>
         <li>World Economic Forum &amp; PwC (2026-06). <em>Artificial Intelligence and the Future of Entry-Level Work: A Framework for Safeguarding and Reinventing Early Career Pathways</em>. <a href="https://www.weforum.org/publications/artificial-intelligence-and-the-future-of-entry-level-work-a-framework-for-safeguarding-and-reinventing-early-career-pathways/" target="_blank" rel="noopener">weforum.org/publications/ai-future-entry-level-work…</a></li>
       </ol>
+
+      <div class="bonus-card">
+        <h3>🎉 現場抽獎彩蛋與主辦社群傳送門</h3>
+        <div class="bonus-split">
+          <figure class="photo-figure">
+            <img src="/projects/one-more-step/futures-thinking-yc/06-day1-raffle-bonus.webp" width="1200" height="1017" loading="lazy" decoding="async" alt="Day 1 CoWorking 活動抽獎投影畫面，顯示 Ching-Wei Ye 抽中免費一日通行證與 ContentDriven 介紹卡片">
+            <figcaption class="photo-caption">
+              會後場地 Day 1 CoWorking 抽獎彩蛋：大螢幕抽到我的資料卡，獲得免費一日通行證。
+              <span class="photo-credit">Photo credit：主辦單位 IxDF Taipei × Speculative Futures Taipei（場地：Day 1 CoWorking）</span>
+            </figcaption>
+          </figure>
+          <div class="bonus-info">
+            <p>工作坊尾聲的驚喜插曲——在 <a href="https://day1taipei.com/" target="_blank" rel="noopener">Day 1 CoWorking</a> 的現場抽獎意外中獎，大螢幕秀出我正在打造的 AI 行銷協作工具 ContentDriven，還拿回一張免費 Day Pass！想追蹤後續工作坊與空間活動，可直接透過下方官方連結聯繫：</p>
+            <ul class="community-links">
+              <li>
+                <strong>場地夥伴 · Day 1 CoWorking</strong>
+                <a href="https://day1taipei.com/" target="_blank" rel="noopener">Official Site</a> · <a href="https://www.instagram.com/day1taipei/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.threads.com/@day1taipei" target="_blank" rel="noopener">Threads</a> · <a href="https://www.linkedin.com/company/day-1-taipei/" target="_blank" rel="noopener">LinkedIn</a>
+              </li>
+              <li>
+                <strong>主辦社群 · Speculative Futures Taipei</strong>
+                <a href="https://www.speculativefutures.design/taipei" target="_blank" rel="noopener">Taipei Chapter</a> · <a href="https://www.instagram.com/speculativefuturestaipei/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/speculativefuturestaipei" target="_blank" rel="noopener">Facebook</a>
+              </li>
+              <li>
+                <strong>主辦社群 · IxDF Taipei</strong>
+                <a href="https://ixdf.org/local-group/asia/taiwan/taipei" target="_blank" rel="noopener">Taipei Group</a> · <a href="https://www.facebook.com/groups/idftaipei/" target="_blank" rel="noopener">FB 社團</a> · <a href="https://www.linkedin.com/groups/13351550/" target="_blank" rel="noopener">LinkedIn 社團</a> · <a href="https://www.threads.com/@ixdf_org" target="_blank" rel="noopener">IxDF Threads</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
 
       <p class="author-note">作者為職能治療師、高齡化與認知退化AI篩檢研究者、臨床研究軟體開發者，整理自 2026 年 12 月 6 日參與 Speculative Futures Taipei × IxDF Taipei「AI &amp; 工作未來參與式工作坊」現場演練與個人思考延伸。</p>
     </section>
