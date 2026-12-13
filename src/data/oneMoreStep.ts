@@ -27,6 +27,16 @@ export interface OmsDoc {
 
 export const oneMoreStep: OmsDoc[] = [
   {
+    slug: 'winter-visit',
+    title: '冬夜來信｜從 NFC 工作坊的 2D 名片到 3D 拜訪',
+    titleEn: 'A Winter Visit · From a 2D Card to a 3D Walk',
+    description: '週三讀書會和週末工作坊都要做聖誕專案，我就一起做了。到了現場，剩下的時間拿來做什麼？我讓名片上的狐狸搬進小屋，也整理了三個適合第一次用 AI 開發的點子。',
+    descriptionEn: 'I made one Christmas project for two events. With an afternoon to spare, I moved the fox on my card into a 3D cabin. Here are three ways to start your own AI project.',
+    tags: ['Codex', 'NFC', 'Three.js'],
+    date: '2026-12-13',
+    url: '/projects/winter-visit/',
+  },
+  {
     slug: 'futures-thinking-yc',
     title: 'AI 時代的前瞻設計思考：從未來錐、未來輪到 YC 創業選題',
     titleEn: 'Futures Design Thinking & YC Startup Ideas',
