@@ -29,7 +29,7 @@ const lang = isEn ? 'en' : 'zh-TW';
     headline: title, description, url, mainEntityOfPage: url, inLanguage: lang,
     image: new URL(cover, Astro.site).href,
     author: { '@id': 'https://mattye.dev/#person' },
-    datePublished: '2026-12-13', dateModified: '2026-12-13',
+    datePublished: '2026-12-13', dateModified: '2026-12-14',
   })} />
   <article class="visit">
     <a class="back" href={localeHref('/projects/', Astro.currentLocale)}>
@@ -39,7 +39,7 @@ const lang = isEn ? 'en' : 'zh-TW';
     <p class="event"><T zh="用 Codex 做一份 NFC 聖誕禮物" en={workshop} /></p>
 
     <p class="note">Ching-Wei (Matt) Ye · <a href={localeHref('/projects/one-more-step/', Astro.currentLocale)}>One More Step</a></p>
-    <p><T zh="我把一張數位名片做成了三段雪地小路。訪客每挑一個想問我的問題，就往小屋走一段。到了屋裡，點一下狐狸能找回剛才選的三題。至於答案，得來問我本人。" en="I turned my digital card into a walk through the snow. Each question you pick brings you one stretch closer to my cabin. Inside, tap the fox to see your three questions again. For the answers, you’ll have to ask me in person." /></p>
+    <p><T zh="上一次參加 Codex 的活動，其實是順道去的。當天剛好參加了另一場活動，結束後才過去，因為沒有正式報名，沒能完整體驗到整個活動的過程，覺得有點可惜。" en="I happened to drop in on a Codex event once, after another event I’d attended had ended. I hadn’t registered and only caught part of it. I wished I’d had a chance to stay for the whole thing." /></p>
     <dl class="facts">
       <dt><T zh="活動主辦單位" en="Presented by" /></dt>
       <dd><a href="https://luma.com/codex-community?k=c">Codex Community Events</a></dd>
@@ -73,14 +73,14 @@ const lang = isEn ? 'en' : 'zh-TW';
     </details>
     <section id="gift">
       <h2><T zh="週三的讀書會，週末的聖誕禮物" en="One Christmas project for two events" /></h2>
-      <p><T zh="上一次參加 Codex 的活動，是另一場活動結束後順道過去的。當時沒正式報名，只跟到一部分，覺得有點可惜。這次看到聖誕節場，我想，週末就來偷個閒，用 AI 做點跟工作無關的事吧。" en="The last time I dropped in on a Codex event, I was on my way back from another gathering. I hadn’t signed up and only caught part of it. When I saw the Christmas workshop, I figured I’d take an afternoon off and use AI for something that had nothing to do with work." /></p>
+      <p><T zh="這次看到有聖誕節的特別場，想說可以趁著週末偷個閒，利用 AI 做一點跟工作無關的事。另一個吸引我報名的原因是近場通訊（Near Field Communication，NFC）。過去自己做過一些軟體開發，倒是還沒試過把自己寫的程式跟一個實體物品結合起來，讓拿到這個物品的人可以直接用手機跟它互動。" en="The Christmas edition sounded like a good excuse to take a weekend afternoon off and do something with AI that had nothing to do with work. I was also curious about near-field communication (NFC). I’d written software before, but I’d never connected it to a physical object that someone could interact with using their phone." /></p>
       <p><T zh="剛好同一週的星期三，Generative AI 讀書會年會也要大家展示一個自己做的聖誕專案。兩場活動都要做聖誕禮物，我就一起做了。那張" en="That Wednesday, my generative AI reading group was holding its annual gathering. We were each bringing a Christmas project to demo. I decided to make one thing for both events. By the weekend, my " /><a href="https://telaaurealab.com/festive/xmas"><T zh="聖誕捕夢網明信片" en="Christmas Dreamcatcher Postcard" /></a><T zh="到了週末，連網址都有了。" en=" already had a URL." /></p>
       <p><T zh="到了現場，我才發現自己好像做得太早了。把網址寫進 NFC 標籤，收禮的人用手機碰一下就能打開明信片。剩下這個下午，欸，那我今天要做什麼？" en="At the workshop it dawned on me that I might have started a little too early. All I had left was to write the URL to an NFC tag so someone could open the card with a tap of their phone. What was I going to do with the rest of the afternoon?" /></p>
     </section>
 
     <section id="workshop">
       <h2><T zh="用 NFC 上第一堂課" en="A lesson that starts with a tap" /></h2>
-      <p><T zh="我以前沒做過能讓別人拿手機碰一下就有反應的實體物品。主辦方給了我們兩枚小小的 NFC 標籤。至於手機碰上去會發生什麼事，Jane 一開始就讓我們自己試了。" en="I’d never made a physical object that responded to someone’s phone. The organizers gave us two small NFC tags. Jane let us find out for ourselves what a tap could do right at the start." /></p>
+      <p><T zh="主辦方給了我們兩枚小小的 NFC 標籤。至於手機碰上去會發生什麼事，Jane 一開始就讓我們自己試了。" en="I’d never made a physical object that responded to someone’s phone. The organizers gave us two small NFC tags. Jane let us find out for ourselves what a tap could do right at the start." /></p>
       <p><T zh="手機一碰，就能開啟工作坊網站，領到價值 100 美元的 Codex 使用額度，還能在同一頁找到教材。領到額度當然很開心。以一個常常上台教課的人來說，我更想把這個發教材的方法學起來。" en="A tap opened the workshop site, where we could claim US$100 in Codex credits and find the course materials on the same page. I was delighted with the credits. As someone who teaches a lot, I also wanted to borrow that way of sharing course materials." /></p>
       <p><T zh="Jane 事前把準備工作交代得很清楚，現場每一步又都有範例提示詞可以跟著試。下次帶一群第一次用 AI 的人，我也想讓他們拿起手機，就知道第一句可以怎麼問。唯一覺得可惜的是，最後沒留夠時間讓大家互相碰一輪，看看別人的標籤裡藏了什麼。" en="Jane’s instructions made it clear what to prepare, and each step came with a sample prompt. I’d love to give my next group of beginners a first question to try as soon as they pick up their phones. I only wish we’d had more time at the end to go around the room and see what everyone else had put on their tags." /></p>
 
@@ -92,9 +92,9 @@ const lang = isEn ? 'en' : 'zh-TW';
 
     <section id="evolution">
       <h2><T zh="一張名片，從鋼筆到雪地" en="From pen and paper to a snowy forest" /></h2>
-      <p><T zh="如果把工作坊的兩項任務畫成一棵樹，就會發現最長的那根枝條，長在原本用來暖身的地方。" en="Draw the two workshop tasks as a tree and the longest branch turns out to be the warm-up exercise." /></p>
-      <VisitDiagram name="tree" zh="專案演進樹。明信片沿用舊作，名片則分出平面與立體兩種體驗。" en="Project tree. I reused the postcard and kept both the flat card and the 3D visit." />
-      <p><T zh="第一版像攤開的方格筆記本，能用紅筆圈題。我覺得排版有點簡陋，試著加進動畫、聖誕插畫和雙語切換。換了冬夜信紙，狐狸也出現了，我看了半天，還是覺得差了一點。" en="The first version looked like a squared notebook with a red pen for circling questions. The layout felt a little bare. I tried animation, Christmas illustrations and a language switch. Even with winter stationery and a fox, something still felt missing." /></p>
+      <p><T zh="回過頭來整理這次的開發過程，覺得滿有趣的。原本預期要花時間做的聖誕禮物，因為前幾天讀書會的關係，當天只剩下把明信片的網址寫進 NFC 標籤。反倒是活動一開始，為了讓大家互相認識所做的電子名片，花了我最多時間。" en="Looking back, I find it funny where my time went. Thanks to the reading group, all I had left to do for the gift was write the postcard URL to the NFC tag. The calling card we made to get to know each other ended up taking the most time." /></p>
+      <VisitDiagram name="tree" zh="捕夢網明信片和電子名片的開發過程。電子名片保留了 2D 與 3D 兩個版本。" en="Project tree. I reused the postcard and kept both the flat card and the 3D visit." />
+      <p><T zh="最早嘗試做的版本用了方格筆記本、鋼筆，還可以用紅筆把想問我的問題圈起來。實際做出來之後，覺得整體的排版有點簡陋，跟自己原本想像的有一段落差。後來陸續加了動畫、雙語切換，也因應這次活動的主題改成聖誕節的版本，還是沒有很滿意。" en="The first version had a squared notebook, a fountain pen and red ink for circling questions. The layout looked a little crude compared with what I had in mind. I tried animation, a language switch and a Christmas theme for the occasion. I still wasn’t happy with it." /></p>
       <div class="stages">
         {[
           ['ink', '方格紙、鋼筆和三道問題', 'A pen, graph paper and three questions', 844],
@@ -115,8 +115,8 @@ const lang = isEn ? 'en' : 'zh-TW';
     <section id="tools">
       <h2><T zh="如果讓狐狸住進小屋呢？" en="What if the fox lived in the cabin?" /></h2>
       <p><T zh="回去翻工作坊指引，才發現我漏看了 Jane 建議接上的三個外掛。她提到，接好工具能讓 Codex 多嘗試一些跳出平面的設計。我把 Creative Production、Build Web Apps 和 Game Studio 都接上，再回頭看那張圖。" en="I went back to the workshop guide and found three plugins I’d missed. Jane had suggested they could help Codex explore designs beyond a flat page. I connected Creative Production, Build Web Apps and Game Studio and looked at the picture again." /></p>
-      <p><T zh="狐狸身後有小屋、有樹，地上還有雪。那就讓狐狸搬進去，從樹林裡踩出一條雪徑吧。新朋友掃了 QR code 或碰一下 NFC 標籤，拿到的是一封邀請函。接下來，他要去拜訪那隻狐狸。" en="Behind the fox were a cabin, trees and snow. Why not move the fox indoors and trace a path through the woods? I pictured a new friend scanning a QR code or tapping an NFC tag, finding an invitation and setting off to visit the fox." /></p>
-      <p><T zh="名片上的一長串連結也有地方放了。我想像桌上的名片可以通往 LinkedIn，書本可以連到一個開源專案。物品上方浮著小圖示，讓人知道可以點。我希望對方一邊走，一邊好奇下一步會遇見什麼。" en="That gave me somewhere to put all those links. I imagined a business card on a desk opening LinkedIn and a book leading to an open-source project. A floating icon could give each object away. I wanted visitors to wonder what they’d find next." /></p>
+      <p><T zh="當時我在想，如果要把這張名片從 2D 改成 3D，原本那張聖誕節插圖裡的東西，剛好就可以拿來用。圖裡有一隻狐狸，後面有一間小木屋，周圍有樹林、有雪。那何不乾脆讓狐狸住進那間小木屋？" en="When I started thinking about how to take the card from 2D to 3D, it occurred to me that the Christmas illustration already had most of what I needed. There was a fox, a cabin in the background, trees and snow. Why not let the fox live in that cabin?" /></p>
+      <p><T zh="順著這個想法，剛認識的朋友掃了 QR Code 或感應 NFC 之後，會收到一封邀請函，沿著林間的雪徑去拜訪這隻狐狸。原本我還在想，這麼多連結全部列在一封邀請函上，收到的人應該也覺得滿無聊的。既然都已經走進我家了，書桌上的名片可以連到我的 LinkedIn，書本可以連到我做的開源專案，再用浮在物品上方的小圖示提示。對我來說，設計這段互動的樂趣就在於，原本只是要交換聯絡資料，對方卻會開始好奇接下來還會發生什麼事。" en="That gave me somewhere to put all those links. I imagined a business card on a desk opening LinkedIn and a book leading to an open-source project. A floating icon could give each object away. I wanted visitors to wonder what they’d find next." /></p>
     </section>
 
     <section id="process">
@@ -134,8 +134,8 @@ const lang = isEn ? 'en' : 'zh-TW';
 
     <section id="decisions">
       <h2><T zh="我把哪些決定留給自己？" en="Which decisions do I keep?" /></h2>
-      <p><T zh="最近我很喜歡讓 AI 反過來訪談我。我把收集來的設計工具或指引交給它，請它照著問。這很像產品經理和客戶一起收斂需求。點子可以先講得很遠，最後得有人問，今天能動手的兩個半小時裡，我到底想試什麼、想展示什麼？" en="Lately I’ve been asking AI to interview me. I give it a design exercise or a guide I’ve collected and let it ask the questions. It feels like a product manager working through a brief with a client. We can dream as far ahead as we like, but what do I want to test and show in the two and a half hours I have to build today?" /></p>
-      <blockquote><T zh="如果沒想清楚，AI 也會加速做出大家都不需要的東西。" en="If we skip that question, AI can help us build something nobody needs even faster." /></blockquote>
+      <p><T zh="最近我特別喜歡請 AI 反過來訪談我。平常看到一些覺得有用的思考工具、設計方法或指引，我會收集起來，等到自己有一個想做的題目時，再請 AI 依照這些方法來問我。其實這篇心得也是用類似的方式，讓 Codex 分了幾次訪談我，才把當時做這些決定的脈絡整理出來。" en="Lately I’ve enjoyed having AI interview me. I collect design methods and thinking tools that I find useful. When I have a project in mind, I ask AI to use them to guide its questions. That’s how I put this essay together, too. It took a few rounds of interviews with Codex to work out why I’d made some of these decisions." /></p>
+      <p><T zh="這個過程跟產品經理（Product Manager，PM）和客戶討論需求滿像的。一開始大家的想法都很發散，後續才考量時程、經費、軟硬體的限制，跟參與這個專案的人討論，哪些需求值得在這個階段投入。以這次工作坊來說，光是一張電子名片，其實就可以做得非常複雜。但我只有兩個半小時可以實作，這段時間裡，我最想測試的是什麼？活動結束前，我想 demo 什麼給大家看？這些問題如果沒有先想過，AI 加快了開發速度，我們可能只是更快做出了一堆大家都不需要的東西。" en="It reminds me of a product manager talking through a brief with a client. People start with all sorts of ideas, then work out together what’s worth doing given the time, budget, hardware and software available. Even a calling card can get quite complicated. With two and a half hours to build, what did I most want to test? What did I want to demo by the end? Skip those discussions and we may just get faster at making things nobody needs." /></p>
       <p><T zh="我想試的是，光靠一張底圖和一段描述，Codex 能不能搭出我腦中的場景？故事怎麼走、狐狸坐哪裡、有哪些現成的 3D 模型可以找，我會先交代。至於函式怎麼拆、變數怎麼取名，我就交給它。我記得有一輪只等了大約十到十五分鐘，就能看到場景的變化。以前做 3D 時，光是把粗胚搭起來就要花上好一段時間。" en="Could Codex build the scene I had in mind from an illustration and a description? I set the story, picked a spot for the fox and suggested looking for existing 3D models. I left the functions and variable names to Codex. I remember waiting about ten to fifteen minutes for one round of changes. In my earlier 3D work, even blocking out the scene took a good chunk of time." /></p>
       <p><T zh="學過一點程式，對我最有用的地方是知道該在哪裡介入。手的動作不對，我可以只請它改拆信那一段。想知道選完三題、走進屋裡，狐狸還記不記得我選了什麼，就值得讓 Playwright 從頭操作一次。至於拆信看起來順不順，我自己看動畫比較快。" en="A little programming experience helps me decide where to step in. If the hand looks wrong, I can ask for a change just to the letter animation. To find out whether the fox remembers all three questions, I’d have Playwright walk through the whole visit. To judge whether the letter opens naturally, I’d watch it myself." /></p>
       <p><T zh="版本管理和部署沿用我個人網站的做法。中英文我也都要留著，總不能做了一張想多認識人的名片，卻讓一半的朋友因為語言用不了。" en="I kept the version control and deployment practices I use for my own site. I also wanted both Chinese and English. I’d hate to make a card for meeting people and then leave half my friends out because of the language." /></p>
@@ -144,9 +144,9 @@ const lang = isEn ? 'en' : 'zh-TW';
     <section id="mittens">
       <h2><T zh="為什麼又戴回手套？" en="Why bring back the mittens?" /></h2>
       <p><T zh="第一雙手套看起來像一塊圓餅，旁邊接了一小截圓筒當拇指。我想看看手能不能做得更像真的，就請 Codex 再試一次。" en="The first mitten looked like a pancake with a short cylinder stuck on for a thumb. I asked Codex to try making the hands more lifelike." /></p>
-      <p><T zh="結果手指露出來，反而更奇怪了。我有醫療背景，也做過解剖學相關的專案。看著那幾根手指的形狀和位置，連把它當成卡通人物的手，我都覺得說不過去。" en="The next version showed the fingers, and they looked stranger still. I work in healthcare and have worked on anatomy projects. Even allowing for a cartoon style, I couldn’t get past the shapes and positions of those fingers." /></p>
+      <p><T zh="沒想到這次「優化」完，我反而覺得退步了。手套露出一部分的手指，手指跟手掌的相對位置卻很奇怪。或許跟我本身是職能治療師，最近又剛好在做解剖學、肌肉與動作模擬相關的專案有關。即使把它當成卡通人物的手來看，還是覺得有點說不過去。" en="That round of “improvements” felt like a step backward. Part of each finger was visible, but the way the fingers joined the palm looked off. My training as an occupational therapist and my recent work on anatomy and movement simulations probably had something to do with it. Even for a cartoon hand, I couldn’t quite accept it." /></p>
       <blockquote><T zh="「不，我是說整個手都包上手套，這比較簡單。」" en="“I mean cover the whole hand with a mitten. That’s simpler.”" /></blockquote>
-      <p><T zh="如果今天要做的是寫實動作模擬，我就得繼續追下去。這個下午想讓人感受到的，是聖誕節有人邀你到家裡坐坐。讓手套把手指整個包起來，剛好也符合下雪天的穿著。" en="For a realistic motion study, I’d have kept working on those fingers. What I wanted that afternoon was the feeling of being invited into someone’s home at Christmas. A pair of mittens made perfect sense in the snow." /></p>
+      <p><T zh="如果今天做這個專案的目的是要模擬真實的人體動作，那把手套戴回去，等於把我最需要解決的問題遮起來了。但這次我想 demo 的，是讓收到名片的人有在聖誕節去拜訪一位新朋友的感覺。下雪天戴一雙手套去拜訪朋友，本來就很合理。至於手套裡面的五根手指要模擬到多精細，對這次的體驗有多少幫助？" en="If I’d set out to simulate human motion, putting the mitten back on would have hidden the very problem I needed to solve. Here I wanted to show what it might feel like to visit a new friend at Christmas. Wearing mittens in the snow made sense. How much would visitors gain from a detailed simulation of the five fingers inside?" /></p>
       <p><T zh="我還是很在意那雙手怎麼拆信。先捏住火漆，拉開，再掀起封口，最後抽出舊牛皮紙。門外看起來寬敞的小屋，走進去也得有相稱的空間。坐到屋裡，窗外的雪還得繼續下。" en="I still cared about what the mittens did. Pinch the wax seal, pull it away, lift the flap, then slide out the worn kraft paper. A cabin that looked spacious outside had to feel that way inside. And once you sat down, the snow outside the window had to keep falling." /></p>
     </section>
 
@@ -192,11 +192,11 @@ const lang = isEn ? 'en' : 'zh-TW';
       <h3><T zh="1. 最近有什麼事，每次做都嫌麻煩？" en="1. What’s a task you find tedious every time you do it?" /></h3>
       <p><T zh="挑一件生活裡反覆要做的小事。下次做的時候，順手記下自己做了哪幾步，請 AI 幫你試著把其中最煩的那一步自動化。明天又碰到同一件事，你馬上就知道它有沒有幫上忙。" en="Pick a small task you repeat. Next time, jot down the steps and ask AI to automate the one you dread most. When the task comes around tomorrow, you’ll know whether it helped." /></p>
       <h3><T zh="2. 如果有人想認識你，你會給他哪個網址？" en="2. What link would you send someone who wants to get to know you?" /></h3>
-      <p><T zh="從一張電子名片開始。放上名字、一句介紹和一個最想分享的作品，讓朋友用手機打開。這就是你在網路上的第一個家。" en="Start with a digital card. Add your name, a sentence about yourself and one project you’d love to share. Have a friend open it on their phone. You’ve got a little home on the web." /></p>
-      <p><T zh="等你開始好奇「Google 找得到我嗎？」「大家從哪裡來？」「他們點了哪個作品？」再去認識搜尋引擎收錄、SEO、答案引擎優化（AEO）和 Google Analytics 4（GA4）。有了自己的網站，這些名詞就跟自己的問題連起來了。" en="Eventually you’ll wonder whether Google can find you, how visitors arrive and which projects they click. That’s a good time to explore indexing, search engine optimization (SEO), answer engine optimization (AEO) and Google Analytics 4 (GA4). Now you have your own questions to bring to those tools." /></p>
+      <p><T zh="以我自己經營個人網站的經驗來說，我會推薦把架設個人網站當成練習 AI 開發的題目。最簡單的版本，其實就是這次工作坊一開始做的電子名片。即使只做到這一步，也已經有一個網址可以讓剛認識的朋友知道你是誰、做過哪些事情。" en="From my own experience running a personal site, I’d recommend building one as a first AI project. Even the simplest version, the calling card we made at the workshop, gives you a link you can share with someone you’ve just met so they can see who you are and what you’ve done." /></p>
+      <p><T zh="網站架好之後，接下來才會開始好奇，為什麼在 Google 搜尋自己的名字，找不到自己做的網頁？怎麼知道有多少人來看、從哪裡來、對哪些文章有興趣？這時候再去了解網頁怎麼被搜尋引擎收錄、怎麼用 Google Analytics 4（GA4）觀察使用者行為，甚至去認識搜尋引擎優化（SEO）和答案引擎優化（AEO），就比較容易理解這些工具和方法各自在處理什麼問題。" en="Eventually you’ll wonder whether Google can find you, how visitors arrive and which projects they click. That’s a good time to explore indexing, search engine optimization (SEO), answer engine optimization (AEO) and Google Analytics 4 (GA4). Now you have your own questions to bring to those tools." /></p>
       <h3><T zh="3. 有沒有一個你覺得「如果可以這樣，好像很酷」的點子？" en="3. What idea makes you think, “Wouldn’t it be cool if…”?" /></h3>
-      <p><T zh="我這次的起點很簡單。圖上那隻狐狸，可不可以搬進後面那間小屋？你也可以把腦中的畫面講給 AI 聽，請它先做出你最想看到的那一小段。" en="Mine was simple. Could the fox in the picture move into the cabin behind it? Describe the scene in your head to AI and ask it to build the bit you’re most curious to see." /></p>
-      <p><T zh="我想慢慢把腦中那些沒必要踩的煞車拿掉。下次又冒出「不知道可不可以這樣」的念頭，先讓自己把後面那句話說完。" en="I’m learning to ease off the brakes I put on my own imagination. The next time I catch myself saying “I wonder if I could…”, I want to give myself time to finish the sentence." /></p>
+      <p><T zh="我自己也喜歡拿這類的題目來試。譬如說，看到名片上的狐狸跟小木屋，腦中大概可以想像走在雪地裡、進到屋子裡會是什麼樣子。但如果要我自己從頭開始建模、做動畫，光是想到要花多少時間，我可能就會先問自己，花這麼多時間做一張名片值得嗎？" en="I like trying ideas like this myself. I could picture walking through the snow to visit the fox. If I’d had to model and animate the scene from scratch, I might well have asked myself whether a calling card was worth all that time." /></p>
+      <p><T zh="我覺得這是這次花一個下午來參加活動，對我自己而言很值得的地方。有些事情以前覺得做不到，或是覺得要花太多時間，現在可以先試試看，慢慢把腦中那些其實沒有必要踩的煞車拿掉。這樣或許也比較敢去想，自己希望未來是什麼樣子，又可以怎麼運用 AI，讓這些想像有機會實現。" en="That’s what made the afternoon worthwhile for me. I can try things I once assumed were beyond me or would take too long. Little by little, I can stop putting the brakes on my own imagination and ask what kind of future I’d like to see, and how I might use AI to help make it happen." /></p>
     </section>
 
     <section>
