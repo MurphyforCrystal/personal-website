@@ -6,8 +6,9 @@ flowchart TD
   Art --> Join["整合邀請信、雪徑、小屋"]
   Prototype --> Join
   UI --> Join
-  Join --> Test{"手機上能順利走完嗎？"}
-  Test -->|調整| Join
+  Join --> Test{"手機上能順利<br/>走完嗎？"}
+  Test -->|否| Fix["調整操作與動線"]
+  Fix --> Join
   Test -->|通過| Preview["GitHub PR 與分支預覽"]
   Preview --> Live["確認後合併，發布 Cloudflare"]
   Live --> Sites["同步既有 NFC 入口"]

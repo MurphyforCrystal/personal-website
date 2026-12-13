@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import VisitDiagram from '../../../components/VisitDiagram.astro';
 import T from '../../../components/T.astro';
 import { localeHref } from '../../../lib/i18n';
 
@@ -12,14 +13,24 @@ const assets = '/images/winter-visit/';
 const locale = isEn ? 'en' : 'zh';
 const workshop = 'Make an NFC-Activated Christmas Gift with Codex';
 const experience = 'https://matt-nfc-ink.pages.dev/';
+const screenshot = (key: string) => assets + key + (isEn && key !== 'questions' ? '-en' : '') + '.png';
+const title = isEn ? 'A Winter Visit · My 3D NFC Card with Codex' : '冬夜來信｜用 Codex 把 NFC 名片做成 3D 雪地拜訪';
+const description = isEn
+  ? 'How I turned a 2D card from a Codex Christmas workshop into a 3D visit. Follow the design decisions, explore the Mermaid diagrams and try the walk.'
+  : '在 Codex 聖誕工作坊，我把 2D 名片上的三道破冰題，變成走向小屋的三段雪徑。從拆信動作到手套造型，記錄每次看完預覽後的取捨，附 Mermaid 流程圖與 3D 體驗。';
+const cover = '/images/winter-visit.webp';
+const url = new URL(Astro.url.pathname, Astro.site).href;
+const lang = isEn ? 'en' : 'zh-TW';
 ---
-<BaseLayout
-  title={isEn ? 'A Winter Visit · NFC Christmas Workshop' : '冬夜來信｜用 Codex 做一份 NFC 聖誕禮物'}
-  description={isEn
-    ? 'I reused my dreamcatcher postcard for a Codex Christmas workshop and turned the warm-up exercise into a 3D invitation. Here’s what changed along the way.'
-    : '一場用 Codex 做 NFC 聖誕禮物的工作坊，讓我繼續打磨一張名片。從捕夢網明信片、平面插畫到 3D 雪地拜訪，記下我對工具選擇的體會。'}
-  lang={isEn ? 'en' : 'zh-TW'}
->
+<BaseLayout title={title} description={description} lang={lang} ogType="article" image={cover}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: title, description, url, mainEntityOfPage: url, inLanguage: lang,
+    image: new URL(cover, Astro.site).href,
+    author: { '@id': 'https://mattye.dev/#person' },
+    datePublished: '2026-12-13', dateModified: '2026-12-13',
+  })} />
   <article class="visit">
     <a class="back" href={localeHref('/projects/', Astro.currentLocale)}>
       <T zh="回到個人專案" en="Back to Side Projects" />
@@ -27,6 +38,8 @@ const experience = 'https://matt-nfc-ink.pages.dev/';
     <h1><T zh="冬夜來信" en="A Winter Visit" /></h1>
     <p class="event"><T zh="用 Codex 做一份 NFC 聖誕禮物" en={workshop} /></p>
 
+    <p class="note">Ching-Wei (Matt) Ye · <a href={localeHref('/projects/one-more-step/', Astro.currentLocale)}>One More Step</a></p>
+    <p><T zh="我把一張數位名片做成了三段雪地小路。訪客每挑一個想問我的問題，就往小屋走一段。到了屋裡，點一下狐狸能找回剛才選的三題。至於答案，得來問我本人。" en="I turned my digital card into a walk through the snow. Each question you pick brings you one stretch closer to my cabin. Inside, tap the fox to see your three questions again. For the answers, you’ll have to ask me in person." /></p>
     <dl class="facts">
       <dt><T zh="活動主辦單位" en="Presented by" /></dt>
       <dd><a href="https://luma.com/codex-community?k=c">Codex Community Events</a></dd>
@@ -36,7 +49,7 @@ const experience = 'https://matt-nfc-ink.pages.dev/';
       <dd><time datetime="2026-12-13T13:30:00+08:00"><T zh="2026 年 12 月 13 日" en="December 13, 2026" /></time> · 13:30–17:00 · <T zh="台北" en="Taipei" /></dd>
     </dl>
     <figure>
-      <img src="/images/winter-visit.webp" width="1254" height="1254"
+      <img src={cover} width="1254" height="1254"
         alt={isEn ? 'A fox in a red scarf holds a fountain pen outside a snowy cabin.' : '圍著紅圍巾的狐狸抱著鋼筆，身後是雪地裡亮著燈的小屋。'} />
       <figcaption>
         <T zh="來我家的路上，選幾個問題問我吧！" en="Pick a few questions on the way to my cabin." />
@@ -50,6 +63,8 @@ const experience = 'https://matt-nfc-ink.pages.dev/';
         <li><a href="#evolution"><T zh="專案演進樹與 2D 名片" en="Project tree and the 2D card" /></a></li>
         <li><a href="#tools"><T zh="先接好工具" en="Connecting the tools" /></a></li>
         <li><a href="#process"><T zh="開發流程與選題設計" en="Development and the walk" /></a></li>
+        <li><a href="#mittens"><T zh="為什麼又戴回手套？" en="Why bring back the mittens?" /></a></li>
+        <li><a href="#type"><T zh="邀請信裡的缺字" en="Missing characters in the letter" /></a></li>
         <li><a href="#visit"><T zh="3D 定稿與體驗" en="The finished 3D visit" /></a></li>
       </ol>
     </details>
@@ -65,28 +80,23 @@ const experience = 'https://matt-nfc-ink.pages.dev/';
     <section id="evolution">
       <h2><T zh="一張名片，從鋼筆到雪地" en="From pen and paper to a snowy forest" /></h2>
       <p><T zh="如果把工作坊的兩項任務畫成一棵樹，就會發現最長的那根枝條，長在原本用來暖身的地方。" en="Draw the two workshop tasks as a tree and the longest branch turns out to be the warm-up exercise." /></p>
-      <figure class="diagram">
-        <a href={assets+'tree-'+locale+'.svg'}>
-          <img loading="lazy" src={assets+'tree-'+locale+'.svg'} alt={isEn ? 'Project tree. The postcard stayed as it was. The calling card grew into two experiences.' : '專案演進樹。明信片沿用舊作，名片則分出平面與立體兩種體驗。'} />
-        </a>
-        <figcaption><T zh="專案演進樹。明信片沿用舊作，名片則分出平面與立體兩種體驗。" en="Project tree. The postcard stayed as it was. The calling card grew into two experiences." /> · <a download href={assets+'tree-'+locale+'.mmd'}><T zh="下載 Mermaid 原始碼" en="Download Mermaid source" /></a></figcaption>
-      </figure>
+      <VisitDiagram name="tree" zh="專案演進樹。明信片沿用舊作，名片則分出平面與立體兩種體驗。" en="Project tree. I reused the postcard and kept both the flat card and the 3D visit." />
       <p><T zh="最早的名片像一張方格紙。我保留了紅筆圈題的動作，換上冬夜插畫，再讓訪客切換語言。如果三題都選不出來，就擲個骰子。" en="My first card looked like graph paper. I kept the red ink for circling questions, added the winter illustration and made the card bilingual. Can’t pick a question? Roll the die." /></p>
       <div class="stages">
         {[
           ['ink', '方格紙、鋼筆和三道問題', 'A pen, graph paper and three questions', 844],
-          ['winter', '狐狸、小屋和冬夜信紙', 'A fox, a cabin and winter stationery', 844],
-          ['questions', '換成英文，紅圈還在', 'The same question, still circled in English', 966],
+          ['winter', '狐狸、小屋和冬夜信紙', 'A fox, a cabin and winter stationery', isEn ? 966 : 844],
+          ['questions', '換成英文，紅圈還在', 'A question circled in red', 966],
         ].map(([key, zh, en, height]) => (
           <figure>
-            <a href={`/images/winter-visit/${key}.png`}>
-              <img src={`/images/winter-visit/${key}.png`} width="390" height={Number(height)} loading="lazy" alt={String(isEn ? en : zh)} />
+            <a href={screenshot(String(key))}>
+              <img src={screenshot(String(key))} width="390" height={Number(height)} loading="lazy" alt={String(isEn ? en : zh)} />
             </a>
             <figcaption><T zh={String(zh)} en={String(en)} /></figcaption>
           </figure>
         ))}
       </div>
-      <p class="note"><T zh="點圖片可放大。後兩張是同一版名片切換語言與選題後的畫面。" en="Open any image for a closer look. The last two show the same card before and after picking a question and switching languages." /></p>
+      <p class="note"><T zh="點圖片可放大。後兩張是同一版名片切換語言與選題後的畫面。" en="Tap to enlarge. The first image recreates the original Chinese card with translated prompts and links. The next two show the English card before and after a choice." /></p>
     </section>
 
     <section id="tools">
@@ -98,15 +108,27 @@ const experience = 'https://matt-nfc-ink.pages.dev/';
     <section id="process">
       <h2><T zh="把「選一道題」變成「走一段路」" en="One question, one stretch of trail" /></h2>
       <p><T zh="開始做 3D 前，我先請 Codex 畫出開發流程。插畫裡的森林、信紙和小屋，分別對應到鏡頭怎麼走、訪客怎麼選題，以及到了門口要做什麼。我可以先看圖，逐段確認這趟拜訪合不合理。" en="Before building the 3D version, I asked Codex to draw the workflow. The forest needed a camera path, the letter needed a way to choose questions, and the door needed an action. A diagram let me walk through those decisions before the scene existed." /></p>
-      <figure class="diagram">
-        <a href={assets+'build-'+locale+'.svg'}>
-          <img loading="lazy" src={assets+'build-'+locale+'.svg'} alt={isEn ? 'Development workflow, from mapping the visit to testing it on a small screen.' : '開發流程。先畫出動線，整合場景後在手機尺寸下反覆驗證。'} />
-        </a>
-        <figcaption><T zh="開發流程。先畫出動線，整合場景後在手機尺寸下反覆驗證。" en="Development workflow, from mapping the visit to testing it on a small screen." /> · <a download href={assets+'build-'+locale+'.mmd'}><T zh="下載 Mermaid 原始碼" en="Download Mermaid source" /></a></figcaption>
-      </figure>
-      <p><a href={assets+'plan.mmd'} download><T zh="下載當時的五階段開發提案（Mermaid）" en="Download the original five-phase proposal (Mermaid, Chinese)" /></a></p>
+      <VisitDiagram name="build" zh="開發流程。先畫出動線，整合場景後在手機尺寸下反覆驗證。" en="Development workflow, from mapping the visit to testing it on a small screen." />
+      <details class="contents">
+        <summary><T zh="展開最初的五階段開發提案" en="Explore the original five-phase proposal" /></summary>
+        <VisitDiagram name="plan" zh="最初的提案記錄了當時預想的功能。最後做了哪些取捨，可以往下對照定稿。" en="The initial plan, translated from Chinese. Compare the proposed features with the final screens below." />
+      </details>
       <p><T zh="第一版要先讀信、選完問題，再出發走三段路。試過才發現，明明剛做完三次選擇，怎麼還得再停三次？我把兩段流程疊在一起。現在每選一題，信紙就往下收，眼前的小屋也近了一點。" en="At first, you picked your questions in the letter and then stopped three more times on the walk. Why stop again after making three choices? I combined those steps. Now the paper lowers with each choice and the cabin comes a little closer." /></p>
       <p><T zh="第一站聊今天的工作坊，第二站可以問我寫程式或研究的事，最後一站留給荒唐的假設。像是雪橇拋錨了，要騎水豚還是搭企鵝快車？不想選也能略過，走到門口再決定。" en="The first stop is about the workshop, the second about my work, and the last is pure nonsense. If your sleigh breaks down, do you ride a capybara or take the penguin express? You can skip a stop and choose later." /></p>
+    </section>
+
+    <section id="mittens">
+      <h2><T zh="為什麼又戴回手套？" en="Why bring back the mittens?" /></h2>
+      <p><T zh="我第一次請 Codex 做 3D 時，想從雪徑開始。後來我又加了一小步。既然邀請你來我家，那你手上應該先有一封我寫的信。抽出來，正面是我的自我介紹，翻過去才看見問題。" en="My first brief for the 3D visit started on the trail. Then I asked for one more step. If I’d invited you to my house, you’d have a letter from me in your hands. Pull it out to meet me, then turn the page to find the questions." /></p>
+      <p><T zh="看預覽時，我開始留意拆信的順序。火漆還在，怎麼掀得開信封？我把指令拆細，請那隻手先捏住火漆、拉開，再掀起封口，最後才抽出信紙。小屋也有同樣的問題。在門外看起來很大，跨進去卻突然變窄，我請 Codex 把門裡門外的比例對齊。" en="I watched the order of the movements in the preview. How could I lift the flap with the wax seal still in place? I spelled out the sequence. Pinch the seal, pull it away, lift the flap, then slide out the paper. The doorway needed a similar check. The cabin looked spacious outside but felt cramped inside, so I asked Codex to match the proportions across the threshold." /></p>
+      <blockquote><T zh="「不，我是說整個手都包上手套，這比較簡單。」" en="“I mean cover the whole hand with a mitten. That’s simpler.”" /></blockquote>
+      <p><T zh="這句話是我自己推翻前一次指令時說的。我剛要求手指再寫實一點，結果一看，拆信時我一直在看手指。於是我把手套要了回來。那一輪改的舊牛皮紙和窗外飄雪都留了下來。現在我最想讓人看清楚的，是火漆離開信封的那一刻。" en="That was me reversing my own request. I’d just asked for more realistic hands, and now I kept looking at the fingers. I asked for the mittens back and kept the worn kraft paper and the snow falling outside the window. The moment I wanted people to notice was the seal coming away from the envelope." /></p>
+    </section>
+
+    <section id="type">
+      <h2><T zh="為什麼同一封信裡，有幾個字看起來不一樣？" en="Why did a few characters look different?" /></h2>
+      <p><T zh="換成舊牛皮紙後，我在中文版邀請信上注意到，有幾個字像是換了一支筆寫的。原來網頁只帶了字型裡的一部分字，碰到缺字，瀏覽器就從別的字型借來補上。" en="On the kraft paper, a few characters in the Chinese invitation looked as if someone had switched pens halfway through a sentence. The page shipped with a subset of the font. Whenever a character was missing, the browser borrowed it from another typeface." /></p>
+      <p><T zh="我把修正前後的字型檔拿來比對。原本的檔案收了 165 個字元，把中英文題目、按鈕和標點都算進去，這一版需要 298 個。下次哪怕只換一道破冰題，也可以先跑一次缺字檢查。" en="I compared the two font files. The original covered 165 characters. With the prompts, buttons and punctuation in both languages, this version needed 298. Now I can check the font before publishing even a single new question." /></p>
     </section>
 
     <section id="visit">
@@ -119,7 +141,7 @@ const experience = 'https://matt-nfc-ink.pages.dev/';
           ['door', '抵達門口', 'Knock on the door'],
         ].map(([key, zh, en]) => (
           <figure>
-            <a href={assets+key+'.png'}><img src={assets+key+'.png'} width="390" height="844" loading="lazy" alt={isEn ? en : zh} /></a>
+            <a href={screenshot(key)}><img src={screenshot(key)} width="390" height="844" loading="lazy" alt={isEn ? en : zh} /></a>
             <figcaption><T zh={zh} en={en} /></figcaption>
           </figure>
         ))}
@@ -127,7 +149,7 @@ const experience = 'https://matt-nfc-ink.pages.dev/';
       <p class="note"><T zh="《冬夜來信》手機畫面，點圖可放大。以下體驗提供繁中與英文切換。" en="Mobile screenshots from the finished visit. Tap to enlarge. The experience supports English and Traditional Chinese." /></p>
     </section>
     <section class="ending">
-      <img src="/images/winter-visit/cabin.png" width="390" height="844" loading="lazy"
+      <img src={screenshot('cabin')} width="390" height="844" loading="lazy"
         alt={isEn ? 'A fox on the sofa between a lit Christmas tree and the fireplace.' : '狐狸坐在聖誕樹與壁爐中間的沙發上。'} />
       <div>
         <h2><T zh="來我家坐坐" en="Come in from the snow" /></h2>
@@ -157,9 +179,6 @@ const experience = 'https://matt-nfc-ink.pages.dev/';
   .contents { margin:1.5rem 0; background:var(--color-surface); padding:.8rem 1rem; border-radius:var(--radius-sm); }
   summary { cursor:pointer; font-weight:650; }
   ol, ul { padding-left:1.35rem; }
-  .diagram { margin:1.5rem 0; }
-  .diagram img { display:block; background:#faf9f5; border-radius:var(--radius-sm); width:100%; padding:.5rem; }
-  .diagram figcaption { color:var(--color-text-muted); font-size:.9rem; margin-top:.6rem; }
   section { scroll-margin-top:8rem; }
   .visit { max-width: var(--max-width); margin: 0 auto; line-height: 1.85; }
   .back, .note { font-size: .92rem; }
