@@ -79,7 +79,7 @@ export const staticPageMeta: StaticPageMeta[] = [
     "twitterCreator": "@MattChingWeiYe",
     "articlePublishedTime": "2026-12-07T00:00:00+08:00",
     "jsonLd": [
-      "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"Article\",\n    \"headline\": \"AI 時代的前瞻設計思考：從未來錐、未來輪到 YC 創業選題\",\n    \"description\": \"當 UI 與軟體開發變得極度容易，如何用未來錐、三維情境矩陣、未來輪與 What if 黃金圈畫布，對接 Paul Graham「Live in the future, then build what's missing」。附通用模板與互動矩陣。\",\n    \"url\": \"https://mattye.dev/projects/one-more-step/futures-thinking-yc/\",\n    \"inLanguage\": \"zh-TW\",\n    \"image\": \"https://mattye.dev/og-logo.png\",\n    \"author\": {\n      \"@id\": \"https://mattye.dev/#person\"\n    },\n    \"publisher\": {\n      \"@id\": \"https://mattye.dev/#person\"\n    },\n    \"mainEntityOfPage\": \"https://mattye.dev/projects/one-more-step/futures-thinking-yc/\",\n    \"datePublished\": \"2026-12-07\",\n    \"dateModified\": \"2026-12-08\"\n  }"
+      "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"Article\",\n    \"headline\": \"AI 時代的前瞻設計思考：從未來錐、未來輪到 YC 創業選題\",\n    \"description\": \"當 UI 與軟體開發變得極度容易，如何用未來錐、三維情境矩陣、未來輪與 What if 黃金圈畫布，對接 Paul Graham「Live in the future, then build what's missing」。附通用模板與互動矩陣。\",\n    \"url\": \"https://mattye.dev/projects/one-more-step/futures-thinking-yc/\",\n    \"inLanguage\": \"zh-TW\",\n    \"image\": \"https://mattye.dev/og-logo.png\",\n    \"author\": {\n      \"@id\": \"https://mattye.dev/#person\"\n    },\n    \"publisher\": {\n      \"@id\": \"https://mattye.dev/#person\"\n    },\n    \"mainEntityOfPage\": \"https://mattye.dev/projects/one-more-step/futures-thinking-yc/\",\n    \"datePublished\": \"2026-12-07\",\n    \"dateModified\": \"2026-12-13\"\n  }"
     ]
   },
   {

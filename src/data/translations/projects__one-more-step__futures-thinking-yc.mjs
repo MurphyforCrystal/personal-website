@@ -13,19 +13,27 @@ export const MAP = {
     'Futures Thinking in the AI Era: From the Futures Cone and Futures Wheel to YC Startup Ideas',
   '當 UI 與軟體開發的門檻快速歸零，真正難的是想清楚「未來缺什麼、今天該做什麼」。整理我在推測設計工作坊學到的整套結構化工具，做成可套用的通用模板，並接回 Y Combinator 的選題思考。':
     'As the cost of building UI and software drops toward zero, the hard question is figuring out what the future is missing and what to build today. Here is the structured toolkit from a speculative design workshop, turned into reusable templates and bridged to Y Combinator startup thinking.',
-  '工作坊名稱': 'Workshop',
-  '：#2026 週末未來 Future Weekend — AI &amp; 工作未來參與式工作坊':
-    ': #2026 Future Weekend — Participatory Workshop on AI &amp; the Future of Work',
-  '主辦單位': 'Organizers',
-  '日期與地點': 'Date &amp; Venue',
-  '：2026 年 12 月 6 日（週日）14:00–18:00｜臺北 Day 1 CoWorking（國父紀念館站）':
-    ': Sunday, December 6, 2026, 14:00-18:00 | Day 1 CoWorking, Taipei (MRT Sun Yat-sen Memorial Hall)',
+  '工作坊名稱：': 'Workshop: ',
+  '#2026 週末未來 Future Weekend — AI &amp; 工作未來參與式工作坊':
+    '#2026 Future Weekend — Participatory Workshop on AI &amp; the Future of Work',
+  '主辦單位：': 'Organizers: ',
+  '講者與引導：': 'Speakers &amp; Facilitators: ',
+  '日期與地點：': 'Date &amp; Venue: ',
+  '2026 年 12 月 6 日（週日）14:00–18:00｜臺北':
+    'Sunday, December 6, 2026, 14:00-18:00 |',
+  '（國父紀念館站）': ' (Taipei, MRT Sun Yat-sen Memorial Hall)',
   '前瞻設計': 'Futures Thinking',
   '設計思考': 'Design Thinking',
   'YC 創業選題': 'YC Startup Ideas',
-  '工作坊實作筆記': 'Workshop Field Notes',
+  '工作坊全體參與者與講師大合照：前排舉著 Speculative Futures Taipei 與 IxDF 標誌（Day 1 CoWorking，2026-12-06）。':
+    'Group photo with all workshop participants and facilitators holding the Speculative Futures Taipei and IxDF signs at Day 1 CoWorking (2026-12-06).',
+  '2026 年 12 月 6 日 Speculative Futures Taipei × IxDF Taipei「AI &amp; 工作未來」參與式工作坊全體合照':
+    'Group photo from the Speculative Futures Taipei × IxDF Taipei AI &amp; Future of Work participatory workshop on Dec 6, 2026',
+  'Photo credit：主辦單位 IxDF Taipei × Speculative Futures Taipei':
+    'Photo credit: Organizers IxDF Taipei × Speculative Futures Taipei',
 
   /* ── TOC ── */
+  '展開章節目錄（8 節）': 'Table of Contents (8 sections)',
   '起點：UI 容易、UX 缺席': 'Start: UI Easy, UX Missing',
   '未來思考 vs. 設計思考': 'Futures vs. Design Thinking',
   '未來錐 PPPP': 'Futures Cone (PPPP)',
@@ -47,8 +55,12 @@ export const MAP = {
   '那段時間我剛好也在思考創業選題與接下來該往哪裡投入。走進由':
     'Around that same time, I was weighing startup directions and where to place my energy next. Walking into the workshop hosted by ',
   '與': ' and ',
-  '主辦的工作坊，跟著 Phil Balagtas、Ricky Yu 和 Lydia Lu 走完四個小時的參與式演練後，我有個很深的體會：這套前瞻設計（Futures / Speculative Design）的方法並不是什麼我完全沒想過的新道理，而是它用文獻和清楚的步驟，把我原本零散放在腦袋裡的思考習慣':
-    ' — four hours of hands-on exercises led by Phil Balagtas, Ricky Yu, and Lydia Lu — left me with a clear takeaway: Futures and Speculative Design was not an alien philosophy to me. Instead, its literature and explicit steps gave ',
+  '主辦的工作坊，跟著創辦倡議者':
+    ' - four hours of hands-on exercises led by founder ',
+  '與分會主理人': ' and local chapter leads ',
+  '及': ' and ',
+  '走完四個小時的參與式演練後，我有個很深的體會：這套前瞻設計（Futures / Speculative Design）的方法並不是什麼我完全沒想過的新道理，而是它用文獻和清楚的步驟，把我原本零散放在腦袋裡的思考習慣':
+    ' - left me with a clear takeaway: Futures and Speculative Design was not an alien philosophy to me. Instead, its literature and explicit steps gave ',
   '結構化': 'structure',
   '下來——讓我自己看懂原來我平常就是這樣想事情的，也終於有一套共通語言，能清楚地把這些思考過程跟別人溝通。':
     ' to the mental habits I already carried around loosely in my head. It showed me how I naturally reason about problems and gave me a shared vocabulary to communicate those steps with others.',
@@ -331,8 +343,35 @@ export const MAP = {
   '小金庫': 'treasury box',
   '，用好幾條': ' out of scrap materials, wrapped ',
   '布條': 'labeled cloth strips',
+  '小組現場實作：針對我們抽到的「進展停滯時代」，把一到三階連鎖效應寫進桌面未來輪大海報。':
+    'Table breakout exercise: mapping 1st- to 3rd-order ripple effects onto the Futures Wheel canvas for our assigned "Stalled Progress" scenario.',
+  '分組圍桌進行「進展停滯時代」未來輪（Futures Wheel）便利貼推演現場':
+    'Team members gathered around the table mapping sticky notes onto the Stalled Progress Futures Wheel canvas',
+  '桌面上串起完整推演：從左方的「AI 財富輪迴計畫」與三色便利貼共識、右上方的《DAILY NEWS》未來頭條，到右下方的 What if「財富分配器」畫布。':
+    'Full tabletop synthesis: from the AI Wealth Redistribution notes and 3-color sticky vote on the left, to the DAILY NEWS future headline top-right and the What-If "Wealth Allocator" canvas bottom-right.',
+  '工作坊桌上實作總覽：左側 AI 財富輪迴計畫筆記、中央長照基金金庫、右上每日新聞頭條與右下 What if 四格畫布':
+    'Tabletop overview of the workshop output featuring AI Wealth Redistribution sticky notes, Long-Term Care vault, DAILY NEWS headline, and What-If canvas',
+  '把多方資金循環做成桌面上摸得到的實體原型':
+    'Turning the Multi-Party Funding Loop into a Tangible Tabletop Prototype',
   '貼上金額標籤來代表稅收與資金怎麼流進基金，再做出不同顏色的手作角色代表長輩與年輕人，用細線與小物件串出「誰提供照護服務、誰繳稅換保障、資金怎麼透過基金回流給第一線照護者與創業者」。當整個多方循環被擺在桌面上看得到、摸得到時，現場其他組很快就能針對稅率公平性或道德風險直接貼便利貼辯論——這比只寫十頁文字提案有力得多。':
     ' marked with tax amounts to show inflows into the fund, and built color-coded figurines representing elders and young caregivers linked by strings showing who funds protection, who delivers care, and how capital flows back to frontline workers and ventures. Seeing and touching the full loop on the table let other groups immediately slap yellow and red sticky notes onto tax fairness and moral-hazard risks — far sharper than a ten-page memo.',
+  '金庫與流向布條': 'Treasury Box &amp; Cash-Flow Strips',
+  '：標記富人與企業如何注資基金、換取減稅與照護保障。':
+    ': Marks how high-income donors and profitable firms fund the pool for tax relief and care priority.',
+  '出資者與長照稅物件': 'Donor &amp; LTC Tax Artifacts',
+  '：拆解不同產業依獲利動態調整的長照貢獻稅率。':
+    ': Models sector-tiered contribution rates scaled dynamically to industry GDP impact and profit.',
+  '服務預約與照護角色': 'Care Booking &amp; Community Roles',
+  '：現場做出 QR 服務預約湯匙與受照護者角色，串聯第一線服務與補助回饋。':
+    ': Physical QR booking spoon and elder/caregiver tokens connecting frontline service delivery with tax rebates.',
+  '現場拼出的「長照基金金庫」敘事原型特寫：資金布條、出資者盒與服務預約節稅機制一覽。':
+    'Close-up of the Long-Term Care Fund Treasury physical prototype, showing cash-flow strips, donor tin, tax pouches, and the QR booking mechanism.',
+  '長照基金金庫實體敘事原型特寫：金庫紙盒、資金流布條、出資者盒、長照稅包裝與服務預約 QR 湯匙':
+    'Close-up of the Long-Term Care Fund Treasury diegetic prototype built with boxes, flow ribbons, pouches, and QR booking token',
+  '工作坊壓軸主題「What if ? 建造 2035 未來的產品和服務」，邀請每一組把抽象趨勢收斂成一個具體物件。':
+    'Closing prompt slide: "What if? Building Products and Services for 2035", challenging each table to compress abstract trends into one tangible artifact.',
+  '現場投影畫面「What if ? 建造 2035 未來的產品和服務」與 Speculative Futures Taipei、IxDF 桌牌':
+    'Workshop projection slide reading What if? Building Products and Services for 2035 above Speculative Futures Taipei and IxDF signs',
 
   /* ── Section 7: What if Golden Circle & YC ── */
   '七、What if 敘事原型（黃金圈）× 接軌 YC 創業選題原則':
@@ -438,6 +477,21 @@ export const MAP = {
   ', 9(3), 26–29; 彙編於 Glenn, J. C., &amp; Gordon, T. J. (Eds.) (2009),':
     ', 9(3), 26–29; collected in Glenn, J. C., &amp; Gordon, T. J. (Eds.) (2009),',
   '三、工作坊引用之外部公開報告（2026）': 'III. Public Reports Cited in the Workshop (2026)',
+  '🎉 現場抽獎彩蛋與主辦社群傳送門': '🎉 Post-Workshop Bonus &amp; Community Links',
+  '會後場地 Day 1 CoWorking 抽獎彩蛋：大螢幕抽到我的資料卡，獲得免費一日通行證。':
+    'Venue raffle bonus at Day 1 CoWorking: my profile card landed on the big screen for a free Day Pass.',
+  'Day 1 CoWorking 活動抽獎投影畫面，顯示 Ching-Wei Ye 抽中免費一日通行證與 ContentDriven 介紹卡片':
+    'Day 1 CoWorking raffle screen showing Ching-Wei Ye winning a free Day Pass with a ContentDriven profile card',
+  'Photo credit：主辦單位 IxDF Taipei × Speculative Futures Taipei（場地：Day 1 CoWorking）':
+    'Photo credit: Organizers IxDF Taipei × Speculative Futures Taipei (Venue: Day 1 CoWorking)',
+  '工作坊尾聲的驚喜插曲——在': 'A fun surprise to close the evening at ',
+  '的現場抽獎意外中獎，大螢幕秀出我正在打造的 AI 行銷協作工具 ContentDriven，還拿回一張免費 Day Pass！想追蹤後續工作坊與空間活動，可直接透過下方官方連結聯繫：':
+    ' — my profile popped up in the post-workshop raffle showcasing ContentDriven alongside a free Day Pass! To follow future workshops and coworking events, connect via the official channels below:',
+  '場地夥伴 · Day 1 CoWorking': 'Venue Partner · Day 1 CoWorking',
+  '主辦社群 · Speculative Futures Taipei': 'Co-Host · Speculative Futures Taipei',
+  '主辦社群 · IxDF Taipei': 'Co-Host · IxDF Taipei',
+  'FB 社團': 'Facebook Group',
+  'LinkedIn 社團': 'LinkedIn Group',
   '作者為職能治療師、高齡化與認知退化AI篩檢研究者、臨床研究軟體開發者，整理自 2026 年 12 月 6 日參與 Speculative Futures Taipei × IxDF Taipei「AI &amp; 工作未來參與式工作坊」現場演練與個人思考延伸。':
     'Author is an occupational therapist, researcher in aging and AI-based cognitive screening, and clinical research software developer. Compiled from hands-on participation and personal reflections at the Speculative Futures Taipei × IxDF Taipei "AI &amp; Future of Work" participatory workshop on December 6, 2026.',
   'One More Step · 葉淨維 Matt Ye — 把複雜的東西搞懂，然後寫下來。':
