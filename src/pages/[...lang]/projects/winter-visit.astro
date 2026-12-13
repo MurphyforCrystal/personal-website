@@ -66,7 +66,6 @@ const lang = isEn ? 'en' : 'zh-TW';
         <li><a href="#process"><T zh="先畫流程，再多走一步" en="Sketching the visit" /></a></li>
         <li><a href="#decisions"><T zh="我把哪些決定留給自己？" en="Which decisions do I keep?" /></a></li>
         <li><a href="#mittens"><T zh="為什麼又戴回手套？" en="Why bring back the mittens?" /></a></li>
-        <li><a href="#type"><T zh="邀請信裡的缺字" en="Missing characters in the letter" /></a></li>
         <li><a href="#visit"><T zh="3D 定稿與體驗" en="The finished 3D visit" /></a></li>
         <li><a href="#start"><T zh="One More Step｜第一次用 AI 開發，可以做什麼？" en="One More Step · Three ideas for a first project" /></a></li>
       </ol>
@@ -84,9 +83,7 @@ const lang = isEn ? 'en' : 'zh-TW';
       <p><T zh="手機一碰，就能開啟工作坊網站，領到價值 100 美元的 Codex 使用額度，還能在同一頁找到教材。領到額度當然很開心。以一個常常上台教課的人來說，我更想把這個發教材的方法學起來。" en="A tap opened the workshop site, where we could claim US$100 in Codex credits and find the course materials on the same page. I was delighted with the credits. As someone who teaches a lot, I also wanted to borrow that way of sharing course materials." /></p>
       <p><T zh="Jane 事前把準備工作交代得很清楚，現場每一步又都有範例提示詞可以跟著試。下次帶一群第一次用 AI 的人，我也想讓他們拿起手機，就知道第一句可以怎麼問。唯一覺得可惜的是，最後沒留夠時間讓大家互相碰一輪，看看別人的標籤裡藏了什麼。" en="Jane’s instructions made it clear what to prepare, and each step came with a sample prompt. I’d love to give my next group of beginners a first question to try as soon as they pick up their phones. I only wish we’d had more time at the end to go around the room and see what everyone else had put on their tags." /></p>
 
-      <p><T zh="我決定把剩下的時間花在暖身練習，替自己做一張數位名片。交換名片，對方知道以後可以去哪裡找到我。可是兩個人就站在彼此面前，接下來聊什麼？" en="I decided to spend the rest of my time on the warm-up exercise, a digital calling card. A card tells you how to find me later. But if we’re standing right there together, what do we talk about now?" /></p>
-      <blockquote><T zh="「把捕夢網寫成程式，哪一步最難？」" en="“What was hardest about turning a dreamcatcher into code?”" /></blockquote>
-      <p><T zh="這是名片上的一道題目。我把問題列出來，答案留到見面時再說。" en="That’s one of the questions on my card. I left the answers for when we meet." /></p>
+      <p><T zh="既然明信片已經有了，我想乾脆拿暖身活動做的電子名片來試試看，在一個下午的時間裡，Codex 到底能幫我做到什麼程度？" en="Since I already had the postcard, I decided to see how far I could take the digital calling card from the warm-up exercise with Codex in one afternoon." /></p>
       <a class="source" href="https://luma.com/8lm21esz" target="_blank" rel="noopener noreferrer"><T zh="在 Luma 看工作坊介紹" en="Read the workshop brief on Luma" /></a>
     </section>
 
@@ -128,8 +125,8 @@ const lang = isEn ? 'en' : 'zh-TW';
         <summary><T zh="展開最初的五階段開發提案" en="Explore the original five-phase proposal" /></summary>
         <VisitDiagram name="plan" zh="最初的提案記錄了當時預想的功能。最後做了哪些取捨，可以往下對照定稿。" en="The initial plan, translated from Chinese. Compare the proposed features with the final screens below." />
       </details>
-      <p><T zh="第一版要先讀信、選完問題，再出發走三段路。試過才發現，明明剛做完三次選擇，怎麼還得再停三次？我把兩段流程疊在一起。現在每選一題，信紙就往下收，眼前的小屋也近了一點。" en="At first, you picked your questions in the letter and then stopped three more times on the walk. Why stop again after making three choices? I combined those steps. Now the paper lowers with each choice and the cabin comes a little closer." /></p>
-      <p><T zh="第一站聊今天的工作坊，第二站可以問我寫程式或研究的事，最後一站留給荒唐的假設。像是雪橇拋錨了，要騎水豚還是搭企鵝快車？不想選也能略過，走到門口再決定。" en="The first stop is about the workshop, the second about my work, and the last is pure nonsense. If your sleigh breaks down, do you ride a capybara or take the penguin express? You can skip a stop and choose later." /></p>
+      <p><T zh="這次開發到一半，實際操作的時候才發現，欸，我在邀請函裡已經選完三個問題了，怎麼走到小木屋的路上，每走一段又要再問我一次？三段路走完，等於又問了三次。" en="Partway through development I tried the walk myself. I’d already picked three questions in the invitation. Why was I being asked again after each stretch of the trail? By the time I reached the cabin, I’d been asked three more times." /></p>
+      <p><T zh="回頭去看，才發現我跟 AI 對這段互動的理解有點落差。我原本想的是，選一個問題就往前走一段，AI 把選問題跟走路當成兩件事，分別做了一次。所以我又回去跟 Codex 說明，請它把這兩段流程合在一起，剛好選完三題，也就走到小木屋門口了。" en="Looking back, I realized Codex and I had understood the interaction differently. I’d imagined that choosing a question would move me forward. Codex had built picking questions and walking as two separate sequences. I went back and asked it to combine them. Now the third choice takes you right to the cabin door." /></p>
     </section>
 
     <section id="decisions">
@@ -147,18 +144,11 @@ const lang = isEn ? 'en' : 'zh-TW';
       <p><T zh="沒想到這次「優化」完，我反而覺得退步了。手套露出一部分的手指，手指跟手掌的相對位置卻很奇怪。或許跟我本身是職能治療師，最近又剛好在做解剖學、肌肉與動作模擬相關的專案有關。即使把它當成卡通人物的手來看，還是覺得有點說不過去。" en="That round of “improvements” felt like a step backward. Part of each finger was visible, but the way the fingers joined the palm looked off. My training as an occupational therapist and my recent work on anatomy and movement simulations probably had something to do with it. Even for a cartoon hand, I couldn’t quite accept it." /></p>
       <blockquote><T zh="「不，我是說整個手都包上手套，這比較簡單。」" en="“I mean cover the whole hand with a mitten. That’s simpler.”" /></blockquote>
       <p><T zh="如果今天做這個專案的目的是要模擬真實的人體動作，那把手套戴回去，等於把我最需要解決的問題遮起來了。但這次我想 demo 的，是讓收到名片的人有在聖誕節去拜訪一位新朋友的感覺。下雪天戴一雙手套去拜訪朋友，本來就很合理。至於手套裡面的五根手指要模擬到多精細，對這次的體驗有多少幫助？" en="If I’d set out to simulate human motion, putting the mitten back on would have hidden the very problem I needed to solve. Here I wanted to show what it might feel like to visit a new friend at Christmas. Wearing mittens in the snow made sense. How much would visitors gain from a detailed simulation of the five fingers inside?" /></p>
-      <p><T zh="我還是很在意那雙手怎麼拆信。先捏住火漆，拉開，再掀起封口，最後抽出舊牛皮紙。門外看起來寬敞的小屋，走進去也得有相稱的空間。坐到屋裡，窗外的雪還得繼續下。" en="I still cared about what the mittens did. Pinch the wax seal, pull it away, lift the flap, then slide out the worn kraft paper. A cabin that looked spacious outside had to feel that way inside. And once you sat down, the snow outside the window had to keep falling." /></p>
-    </section>
-
-    <section id="type">
-      <h2><T zh="為什麼同一封信裡，有幾個字看起來不一樣？" en="Why did a few characters look different?" /></h2>
-      <p><T zh="換成舊牛皮紙後，我在中文版邀請信上注意到，有幾個字像是換了一支筆寫的。原來網頁只帶了字型裡的一部分字，碰到缺字，瀏覽器就從別的字型借來補上。" en="On the kraft paper, a few characters in the Chinese invitation looked as if someone had switched pens halfway through a sentence. The page shipped with a subset of the font. Whenever a character was missing, the browser borrowed it from another typeface." /></p>
-      <p><T zh="我把修正前後的字型檔拿來比對。原本的檔案收了 165 個字元，把中英文題目、按鈕和標點都算進去，這一版需要 298 個。下次哪怕只換一道破冰題，也可以先跑一次缺字檢查。" en="I compared the two font files. The original covered 165 characters. With the prompts, buttons and punctuation in both languages, this version needed 298. Now I can check the font before publishing even a single new question." /></p>
+      <p><T zh="所以最後還是決定用 Q 版的圓手，整隻包上手套來遮醜。這個部分其實可以很簡單，沒必要搞得那麼複雜。" en="So I went back to a round cartoon hand and covered the whole thing with a mitten to hide the awkward bits. I’d made that part a lot more complicated than it needed to be." /></p>
     </section>
 
     <section id="visit">
       <h2><T zh="冬夜來信，3D 定稿" en="A Winter Visit in 3D" /></h2>
-      <p><T zh="我希望訪客先看到自己手上拿著一封信。紅色手套揭開火漆，抽出牛皮紙。走到門前，得自己敲門，才會看見壁爐旁的聖誕樹和沙發上的狐狸。" en="I wanted the visit to begin with a letter in your hands. Red mittens lift the wax seal and pull out a sheet of kraft paper. At the end of the trail, knock to discover the Christmas tree, the fire and the fox on the sofa." /></p>
       <div class="stages">
         {[
           ['invitation', '拆開邀請信', 'Break the seal'],
@@ -206,6 +196,16 @@ const lang = isEn ? 'en' : 'zh-TW';
         <li><a href="https://luma.com/8lm21esz"><T zh="活動資訊與主辦人資料來源" en="Event listing and host details" /></a></li>
         <li><a href={experience+'?flat&lang='+locale}><T zh="開啟平面版名片" en="Open the illustrated 2D card" /></a></li>
       </ul>
+      <h3><T zh="《冬夜來信》是怎麼做出來的？" en="How I built A Winter Visit" /></h3>
+      <p><T zh="現場要把作品放進 NFC 標籤，其實只要寫入一個網址。至於手機打開網址之後，怎麼從一張名片走進小木屋，這次我用到了以下幾個工具。" en="All I needed to write to the NFC tag was a URL. Here’s what I used to build the visit that opens when someone taps it." /></p>
+      <ul class="tech">
+        <li><strong>OpenAI Codex</strong> · <T zh="我把情境口述給 Codex，請它先用 Mermaid 畫出流程，再依照實際操作的結果來回修改。工作坊建議搭配的三個 Plugin 是 Creative Production、Build Web Apps 和 Game Studio。" en="I described the scene to Codex, asked it to map the flow in Mermaid and revised it as I tested. I connected the three plugins recommended at the workshop, Creative Production, Build Web Apps and Game Studio." /></li>
+        <li><strong>HTML / CSS / JavaScript</strong> · <T zh="名片本身是靜態網頁。雙語切換、選題和步行的進度都由瀏覽器處理，沒有另外架設後端。" en="The card is a static site. The browser handles language switching, question selection and progress along the trail without a backend." /></li>
+        <li><a href="https://threejs.org/">Three.js</a> · <T zh="用程式建立信封、手套、森林和小屋的 3D 模型，透過 WebGL 2 在瀏覽器裡呈現。選一題，鏡頭就往前移動一段。裝置不支援 WebGL 2 或偏好減少動態時，預設開啟平面版名片。" en="I built the envelope, mittens, forest and cabin in code. Three.js renders them with WebGL 2 and moves the camera forward with each choice. Visitors without WebGL 2 or with reduced motion enabled start on the 2D card." /></li>
+        <li><a href="https://vite.dev/">Vite</a> · <T zh="在電腦上預覽名片，把各個場景的 JavaScript 打包成網站載入的檔案。" en="I used Vite to preview the card locally and bundle the JavaScript for the scenes." /></li>
+        <li><strong>GitHub / Cloudflare Pages</strong> · <T zh="用 GitHub 管理版本。每次推送分支，Cloudflare Pages 會產生預覽網址，方便我用手機實際走一次。確認後合併到主分支，再由 Cloudflare Pages 發布正式版。" en="I kept the code in GitHub. Cloudflare Pages generated a preview URL for each branch so I could try the walk on my phone. Merging into the main branch published the live version." /></li>
+      </ul>
+      <p><T zh="至於你現在看到的這篇心得，則是用我個人網站原本的框架" en="The workshop journal you’re reading is part of my personal site, which I built with" /> <a href="https://astro.build/">Astro</a><T zh=" 製作的。" en="." /></p>
     </section>
   </article>
 </BaseLayout>
