@@ -480,13 +480,13 @@ export const MAP = {
   '🎉 現場抽獎彩蛋與主辦社群傳送門': '🎉 Post-Workshop Bonus &amp; Community Links',
   '會後場地 Day 1 CoWorking 抽獎彩蛋：大螢幕抽到我的資料卡，獲得免費一日通行證。':
     'Venue raffle bonus at Day 1 CoWorking: my profile card landed on the big screen for a free Day Pass.',
-  'Day 1 CoWorking 活動抽獎投影畫面，顯示 Ching-Wei Ye 抽中免費一日通行證與 ContentDriven 介紹卡片':
-    'Day 1 CoWorking raffle screen showing Ching-Wei Ye winning a free Day Pass with a ContentDriven profile card',
+  'Day 1 CoWorking 活動抽獎投影畫面，顯示 Ching-Wei Ye 抽中免費 Day Pass':
+    'Day 1 CoWorking raffle screen showing Ching-Wei Ye winning a free Day Pass',
   'Photo credit：主辦單位 IxDF Taipei × Speculative Futures Taipei（場地：Day 1 CoWorking）':
     'Photo credit: Organizers IxDF Taipei × Speculative Futures Taipei (Venue: Day 1 CoWorking)',
   '工作坊尾聲的驚喜插曲——在': 'A fun surprise to close the evening at ',
-  '的現場抽獎意外中獎，大螢幕秀出我正在打造的 AI 行銷協作工具 ContentDriven，還拿回一張免費 Day Pass！想追蹤後續工作坊與空間活動，可直接透過下方官方連結聯繫：':
-    ' — my profile popped up in the post-workshop raffle showcasing ContentDriven alongside a free Day Pass! To follow future workshops and coworking events, connect via the official channels below:',
+  '的現場抽獎意外中獎，大螢幕跳出我的名字，幸運拿回一張免費 Day Pass！想追蹤後續工作坊與空間活動，可直接透過下方官方連結聯繫：':
+    ' — my name popped up on the big screen during the post-workshop raffle, winning a free Day Pass! To follow future workshops and coworking events, connect via the official channels below:',
   '場地夥伴 · Day 1 CoWorking': 'Venue Partner · Day 1 CoWorking',
   '主辦社群 · Speculative Futures Taipei': 'Co-Host · Speculative Futures Taipei',
   '主辦社群 · IxDF Taipei': 'Co-Host · IxDF Taipei',
