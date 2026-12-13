@@ -23,7 +23,7 @@ export const projects: Project[] = [
     description: '聖誕禮物沿用捕夢網明信片，反而是工作坊的小練習一路做了下去。看看一張 2D 名片怎麼變成一場 3D 拜訪。',
     descriptionEn: 'I reused my dreamcatcher postcard for the Christmas gift. The workshop warm-up was the project I kept building, from a 2D card to a 3D visit.',
     status: 'live',
-    url: '/projects/winter-visit/',
+    url: '/writing/winter-visit/',
     tags: ['工作坊', 'NFC', '互動名片'],
     tagsEn: ['Workshop', 'NFC', 'Digital Card'],
     internal: true,

@@ -34,7 +34,7 @@ export const oneMoreStep: OmsDoc[] = [
     descriptionEn: 'I made one Christmas project for two events. With an afternoon to spare, I moved the fox on my card into a 3D cabin. Here are three ways to start your own AI project.',
     tags: ['Codex', 'NFC', 'Three.js'],
     date: '2026-12-13',
-    url: '/projects/winter-visit/',
+    url: '/writing/winter-visit/',
   },
   {
     slug: 'futures-thinking-yc',

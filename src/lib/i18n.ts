@@ -21,7 +21,7 @@ export const MIGRATED_PATHS = [
   '/about/',
   '/sponsor/',
   '/projects/',
-  '/projects/winter-visit/',
+  '/writing/winter-visit/',
   '/coaching/',
   '/speeches/',
   '/projects/agent-skills/',
